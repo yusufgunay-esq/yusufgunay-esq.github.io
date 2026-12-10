@@ -1,0 +1,19 @@
+# Günay Studio
+
+> A software house: desktop and mobile applications, games, developer tools and AI software. Founded by Yusuf Günay, working from Türkiye.
+
+## Games
+
+- [Folly Golf](https://yusufgunay-esq.github.io/folly-golf/): a physics golf game touring real landscapes (tea gardens of Giresun, the Bosphorus at night, Cappadocia). Seeded 18-hole courses, computer players and ghost runs, Windows and Android. Status: pre-alpha, in development, not yet released.
+- [Ahali](https://yusufgunay-esq.github.io/ahali/): a neighbourhood life game. Neighbours with small wishes, day cards that close each evening, a workshop unlocked by kept wishes. Status: early development, no public build yet.
+
+## Policies
+
+- [Folly Golf privacy](https://yusufgunay-esq.github.io/folly-golf/gizlilik/) (Turkish and English)
+- [Ahali privacy](https://yusufgunay-esq.github.io/ahali/gizlilik/) (Turkish and English)
+
+## Facts
+
+- Contact: [GitHub](https://github.com/yusufgunay-esq), [LinkedIn](https://www.linkedin.com/company/gunay-studio)
+- Data: the website sets no cookies and loads no trackers; pre-release game builds store data on-device only and make no network connections from game code.
+- Neither game has a release date, a price or a public build yet; the pages describe the current state of development.

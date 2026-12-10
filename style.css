@@ -171,6 +171,16 @@ a { color: inherit; }
   flex-wrap: wrap;
 }
 
+/* Oyun kartı görseli */
+.urun-gorsel.oyun { height: 190px; }
+.urun-gorsel img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  object-position: 50% 45%;
+  display: block;
+}
+
 .dugme-ikincil {
   display: inline-flex;
   align-items: center;
