@@ -8,7 +8,7 @@ This repository is the site itself. Plain HTML, CSS and a little JavaScript, ser
 
 ## BochaZip
 
-![BochaZip product page](bochazip/img/tr/ekran-01.webp)
+![BochaZip product page](https://yusufgunay-esq.github.io/bochazip-site/img/en/ekran-01.webp)
 
 **BochaZip is a Windows 11 archive tool that shrinks the archive as it extracts.**
 
@@ -22,7 +22,9 @@ A disk with 100 GB free, a 70 GB zip to open. An ordinary archive tool extracts 
 - **Opens widely.** ZIP, ZIPX, 7z, RAR 4/5, TAR, GZ, XZ, BZ2, ZST, CAB, ISO/UDF, WIM, DMG, DEB, RPM, APK and JAR. Creates ZIP, 7z and TAR.GZ.
 - **Private and offline.** No telemetry, no account, no ads, no trackers. Files never leave the computer. Zip slip and symbolic links are rejected; suspicious expansions stop with a warning.
 
-**Links:** [Product page](https://yusufgunay-esq.github.io/bochazip/) · [English](https://yusufgunay-esq.github.io/bochazip/en/) · [Microsoft Store](https://apps.microsoft.com/detail/9nf94330sr72) · [Privacy](https://yusufgunay-esq.github.io/bochazip/gizlilik/)
+**Links:** [Product page](https://yusufgunay-esq.github.io/bochazip-site/) · [Türkçe](https://yusufgunay-esq.github.io/bochazip-site/tr/) · [Microsoft Store](https://apps.microsoft.com/detail/9nf94330sr72) · [Privacy](https://yusufgunay-esq.github.io/bochazip-site/gizlilik/)
+
+**The product site has its own public repository:** [bochazip-site](https://github.com/yusufgunay-esq/bochazip-site).
 
 BochaZip is sold on the Microsoft Store with a 7-day full trial and a one-time purchase. No subscription.
 
@@ -35,8 +37,7 @@ BochaZip is sold on the Microsoft Store with a 7-day full trial and a one-time p
 ## Repository layout
 
 ```
-bochazip/            BochaZip product page (TR at the root, EN under en/)
-bochazip/gizlilik/   Privacy policy in Turkish and English
+bochazip/            Redirect stubs to the standalone BochaZip site (old URLs, including the Store privacy URL, keep working)
 folly-golf/          Folly Golf page and privacy policy
 ahali/               Ahali page and privacy policy
 marka/               Studio mark and cover assets
@@ -59,11 +60,11 @@ python -m http.server 8080
 npx serve .
 ```
 
-Open `http://localhost:8080/bochazip/`.
+Open `http://localhost:8080/`. The BochaZip product site is a separate repository: [bochazip-site](https://github.com/yusufgunay-esq/bochazip-site).
 
 ## Deploy
 
-Push to `main`. GitHub Pages builds the site from the repository root. The product page lives at `/bochazip/`, the English version at `/bochazip/en/`.
+Push to `main`. GitHub Pages builds the studio site from the repository root. The BochaZip product page is a separate GitHub Pages site at https://yusufgunay-esq.github.io/bochazip-site/ (English at the root, Turkish at `/tr/`).
 
 ## Licence
 

@@ -4,7 +4,7 @@
 
 ## Applications
 
-- [BochaZip](https://yusufgunay-esq.github.io/bochazip/): an archive tool for Windows 11 that shrinks the archive as it extracts, so a 70 GB zip opens on a disk with 100 GB free. Opens ZIP, 7z, RAR, CAB, ISO, TAR, GZ, XZ, BZ2, ZST and more; creates ZIP, 7z and TAR.GZ. Microsoft Store, 7-day full trial, one-time purchase, no subscription. Offline, no telemetry, no ads. The product page is in Turkish and English.
+- [BochaZip](https://yusufgunay-esq.github.io/bochazip-site/): an archive tool for Windows 11 that shrinks the archive as it extracts, so a 70 GB zip opens on a disk with 100 GB free. Opens ZIP, 7z, RAR, CAB, ISO, TAR, GZ, XZ, BZ2, ZST and more; creates ZIP, 7z and TAR.GZ. Microsoft Store, 7-day full trial, one-time purchase, no subscription. Offline, no telemetry, no ads. The product page is in Turkish and English.
 
 ## Games
 
@@ -13,7 +13,7 @@
 
 ## Policies
 
-- [BochaZip privacy](https://yusufgunay-esq.github.io/bochazip/gizlilik/) (Turkish and English)
+- [BochaZip privacy](https://yusufgunay-esq.github.io/bochazip-site/gizlilik/) (Turkish and English)
 - [Folly Golf privacy](https://yusufgunay-esq.github.io/folly-golf/gizlilik/) (Turkish and English)
 - [Ahali privacy](https://yusufgunay-esq.github.io/ahali/gizlilik/) (Turkish and English)
 
