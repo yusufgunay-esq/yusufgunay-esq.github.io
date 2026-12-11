@@ -2,6 +2,10 @@
 
 > A software house: desktop and mobile applications, games, developer tools and AI software. Founded by Yusuf Günay, working from Türkiye.
 
+## Applications
+
+- [BochaZip](https://yusufgunay-esq.github.io/bochazip/): an archive tool for Windows 11 that shrinks the archive as it extracts, so a 70 GB zip opens on a disk with 100 GB free. Opens ZIP, 7z, RAR, CAB, ISO, TAR, GZ, XZ, BZ2, ZST and more; creates ZIP, 7z and TAR.GZ. Microsoft Store, 7-day full trial, one-time purchase, no subscription. Offline, no telemetry, no ads. The product page is in Turkish and English.
+
 ## Games
 
 - [Folly Golf](https://yusufgunay-esq.github.io/folly-golf/) and its [development log](https://yusufgunay-esq.github.io/folly-golf/gunluk/): a physics golf game touring real landscapes (tea gardens of Giresun, the Bosphorus at night, Cappadocia). Seeded 18-hole courses, computer players and ghost runs, Windows and Android. Status: pre-alpha, in development, not yet released.
@@ -9,6 +13,7 @@
 
 ## Policies
 
+- [BochaZip privacy](https://yusufgunay-esq.github.io/bochazip/gizlilik/) (Turkish and English)
 - [Folly Golf privacy](https://yusufgunay-esq.github.io/folly-golf/gizlilik/) (Turkish and English)
 - [Ahali privacy](https://yusufgunay-esq.github.io/ahali/gizlilik/) (Turkish and English)
 

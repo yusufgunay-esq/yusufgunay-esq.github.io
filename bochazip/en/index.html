@@ -1,0 +1,448 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>BochaZip · Opens even when space is short | Windows archive tool</title>
+<meta name="description" content="BochaZip shrinks the archive as it extracts, so it needs no second copy. Opens ZIP, 7z, RAR, CAB and ISO. Windows 11, offline, no ads.">
+<link rel="canonical" href="https://yusufgunay-esq.github.io/bochazip/en/">
+<link rel="alternate" hreflang="tr" href="https://yusufgunay-esq.github.io/bochazip/">
+<link rel="alternate" hreflang="en" href="https://yusufgunay-esq.github.io/bochazip/en/">
+<link rel="alternate" hreflang="x-default" href="https://yusufgunay-esq.github.io/bochazip/">
+<meta property="og:title" content="BochaZip · Opens even when space is short">
+<meta property="og:description" content="The archive shrinks as it extracts. Open a 70 GB zip on a disk with 100 GB free, without room for a second copy. A quiet archive tool for Windows 11.">
+<meta property="og:type" content="website">
+<meta property="og:url" content="https://yusufgunay-esq.github.io/bochazip/en/">
+<meta property="og:site_name" content="Günay Studio">
+<meta property="og:locale" content="en_US">
+<meta property="og:locale:alternate" content="tr_TR">
+<meta property="og:image" content="https://yusufgunay-esq.github.io/bochazip/og-en.png">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="theme-color" content="#fafaf8">
+<link rel="icon" href="../img/simge.svg" type="image/svg+xml">
+<link rel="apple-touch-icon" href="../img/simge.svg">
+<link rel="stylesheet" href="../stil.css">
+<noscript><style>.ortaya { opacity: 1 !important; transform: none !important; }</style></noscript>
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@graph": [
+    {
+      "@type": "SoftwareApplication",
+      "name": "BochaZip",
+      "url": "https://yusufgunay-esq.github.io/bochazip/en/",
+      "description": "BochaZip opens and shrinks the archive as it extracts: extracted files are cut from the archive, so no second copy is needed. Opens ZIP, 7z, RAR, CAB, ISO, TAR, GZ, XZ, BZ2 and ZST; creates ZIP, 7z and TAR.GZ.",
+      "applicationCategory": "UtilitiesApplication",
+      "applicationSubCategory": "File Compression",
+      "operatingSystem": "Windows 10, Windows 11",
+      "inLanguage": ["tr", "en"],
+      "downloadUrl": "https://apps.microsoft.com/detail/9nf94330sr72",
+      "installUrl": "https://apps.microsoft.com/detail/9nf94330sr72",
+      "image": "https://yusufgunay-esq.github.io/bochazip/og-en.png",
+      "screenshot": [
+        "https://yusufgunay-esq.github.io/bochazip/img/en/ekran-01.webp",
+        "https://yusufgunay-esq.github.io/bochazip/img/en/ekran-02.webp",
+        "https://yusufgunay-esq.github.io/bochazip/img/en/ekran-03.webp"
+      ],
+      "publisher": {
+        "@type": "Organization",
+        "name": "GÜNAY",
+        "url": "https://yusufgunay-esq.github.io/"
+      },
+      "offers": {
+        "@type": "Offer",
+        "url": "https://apps.microsoft.com/detail/9nf94330sr72",
+        "availability": "https://schema.org/InStock"
+      }
+    },
+    {
+      "@type": "FAQPage",
+      "mainEntity": [
+        {
+          "@type": "Question",
+          "name": "Does in-place extraction work on every archive?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "It works on ZIP archives without a password that are not split, when the archive and the destination are on the same drive. ZIP/ZIP64, split ZIP, TAR, TAR.GZ, TAR.XZ, TAR.ZST, multi-block 7z and non-solid RAR are supported. When it cannot be used, the app says so and offers a normal extraction."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "What happens if the power goes out?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "The job is written to a journal. Every file is verified after it is written; before any byte is cut from the archive, size and Windows Security checks run. After an interruption the job resumes where it stopped or the archive returns to its intact state."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Are my files sent anywhere?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "No. BochaZip works offline and contains no telemetry, account, ads or trackers. Archives and the files inside them never leave your computer."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Which formats does it open?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "ZIP, ZIPX, 7z, RAR 4/5, TAR, GZ, XZ, BZ2, ZST, CAB, ISO/UDF, WIM, DMG, DEB, RPM, APK and JAR. It creates ZIP, 7z and TAR.GZ and edits inside ZIP, 7z and TAR."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Can it create RAR archives?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "No. RAR is read-only: it lists, extracts selectively, verifies and can extract in place. Creation and editing are for ZIP, 7z and TAR."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "What happens when the trial ends?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "You can still open archives and look inside. To extract, create and edit, buy it once. There is no subscription."
+          }
+        }
+      ]
+    }
+  ]
+}
+</script>
+</head>
+<body>
+
+<a class="gizli" href="#content">Skip to content</a>
+
+<header class="ust">
+  <div class="shell ust-ic">
+    <a class="studyo" href="/" aria-label="Günay Studio home">
+      <img src="/marka/g-isaret.svg" width="24" height="24" alt="">
+      <span>Günay Studio</span>
+    </a>
+    <span class="bolu" aria-hidden="true">/</span>
+    <a class="urun-ad" href="/bochazip/en/">BochaZip</a>
+    <nav class="ust-gezin" aria-label="Page">
+      <a href="#how">How it works</a>
+      <a href="#features">Features</a>
+      <a href="#screens">Screens</a>
+      <a href="#faq">FAQ</a>
+    </nav>
+    <div class="ust-sag">
+      <a class="dil" href="../" lang="tr" hreflang="tr">TR</a>
+      <a class="dugme dugme--kucuk" href="https://apps.microsoft.com/detail/9nf94330sr72">Get it</a>
+    </div>
+  </div>
+</header>
+
+<main id="content">
+
+  <section class="acilis">
+    <div class="shell acilis-izgara">
+      <div class="acilis-yazi">
+        <p class="ust-yazi"><span class="nokta" aria-hidden="true"></span> Archive tool for Windows 11</p>
+        <h1>Opens even when space is <em>short.</em></h1>
+        <p class="giris">Your disk has 100 GB free and the zip you want to open is 70 GB. BochaZip shrinks the archive as it extracts: extracted files are cut from it. No room for a second copy.</p>
+        <div class="dugme-satiri">
+          <a class="dugme" href="https://apps.microsoft.com/detail/9nf94330sr72">
+            <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 3v12"/><path d="M7 10l5 5 5-5"/><path d="M4 20h16"/></svg>
+            Get it from Microsoft Store
+          </a>
+          <a class="dugme dugme--cizgi" href="#ledger">Try the space ledger</a>
+        </div>
+        <p class="not">7-day full trial · One-time purchase · No subscription</p>
+      </div>
+      <figure class="pencere">
+        <picture>
+          <source srcset="../img/en/ana-koyu.webp" media="(prefers-color-scheme: dark)">
+          <img src="../img/en/ana-acik.webp" width="1920" height="1200" alt="BochaZip home screen: a drop area for archives, the space map and recent archives." fetchpriority="high">
+        </picture>
+      </figure>
+    </div>
+  </section>
+
+  <div class="serit" aria-hidden="true">
+    <div class="shell">ZIP · 7z · RAR · CAB · ISO · TAR · GZ · XZ · BZ2 · ZST · WIM · DMG · APK · JAR</div>
+  </div>
+
+  <section class="bolum" id="ledger">
+    <div class="shell izgara-2 ortaya">
+      <div class="bolum-yazi">
+        <p class="etiket">Space ledger</p>
+        <h2>Know whether it fits before you extract.</h2>
+        <p>Set the archive size and free space yourself. An ordinary tool asks for a second copy of the archive; BochaZip spends the archive itself.</p>
+        <ul class="ince-liste">
+          <li>The space map shows free space and the room needed before the job starts.</li>
+          <li>If it will not fit, the app says so and does not start half a job.</li>
+          <li>In-place extraction works on the same drive, on ZIP archives without a password that are not split.</li>
+        </ul>
+      </div>
+
+      <div class="hesap" id="hesap">
+        <div class="hesap-ust">
+          <div class="hesap-girdi">
+            <label for="arsiv">Archive size <output id="arsiv-deger" for="arsiv">70 GB</output></label>
+            <input id="arsiv" type="range" min="10" max="140" step="1" value="70" aria-label="Archive size in gigabytes">
+          </div>
+          <div class="hesap-girdi">
+            <label for="bos">Free space <output id="bos-deger" for="bos">100 GB</output></label>
+            <input id="bos" type="range" min="20" max="200" step="1" value="100" aria-label="Free space in gigabytes">
+          </div>
+        </div>
+
+        <div class="karsilastirma">
+          <div class="satir">
+            <div class="satir-ust">
+              <span class="satir-ad">Ordinary tool</span>
+              <span class="hukum" id="normal-hukum" aria-live="polite">Not enough · 40 GB short</span>
+            </div>
+            <div class="bar" id="normal-bar" role="img" aria-label="An ordinary tool needs 140 GB; 100 GB is free.">
+              <div class="bar-dilim bar-arsiv" id="normal-arsiv"></div>
+              <div class="bar-dilim bar-dosya" id="normal-dosya"></div>
+            </div>
+            <p class="satir-alt">Archive and extracted files: <span id="normal-gerek">140 GB</span></p>
+          </div>
+
+          <div class="satir">
+            <div class="satir-ust">
+              <span class="satir-ad">BochaZip</span>
+              <span class="hukum" id="bocha-hukum" aria-live="polite">Fits · 30 GB left</span>
+            </div>
+            <div class="bar" id="bocha-bar" role="img" aria-label="BochaZip needs at most 70 GB; 100 GB is free.">
+              <div class="bar-dilim bar-arsiv" id="bocha-arsiv"></div>
+              <div class="bar-dilim bar-dosya" id="bocha-dosya"></div>
+            </div>
+            <p class="satir-alt">The archive shrinks as it extracts; the total never grows: <span id="bocha-gerek">70 GB</span></p>
+          </div>
+        </div>
+
+        <div class="hesap-alt">
+          <button class="dugme dugme--kucuk dugme--cizgi" id="oynat" type="button">
+            <svg width="14" height="14" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M8 5.5v13l11-6.5z"/></svg>
+            Play
+          </button>
+          <div class="lejant" aria-hidden="true">
+            <span class="lejant-arsiv">Archive</span>
+            <span class="lejant-dosya">Extracted files</span>
+            <span class="lejant-bos">Free</span>
+          </div>
+        </div>
+
+        <p class="not">In-place extraction works on ZIP archives without a password that are not split, when the archive and the destination are on the same drive. Otherwise the app says so and offers a normal extraction.</p>
+      </div>
+    </div>
+  </section>
+
+  <section class="bolum" id="how">
+    <div class="shell">
+      <div class="bolum-ust ortaya">
+        <p class="etiket">How it works</p>
+        <h2>Three steps to win space.</h2>
+        <p>Nothing is removed from the archive before the written file is verified. If the job is interrupted, the archive returns to its intact state or the job resumes where it stopped.</p>
+      </div>
+      <div class="adimlar ortaya">
+        <div class="adim">
+          <h3>Measures</h3>
+          <p>The space map shows free space on the disk, how much the extraction will take and what in-place extraction saves, before the job starts.</p>
+        </div>
+        <div class="adim">
+          <h3>Writes and verifies</h3>
+          <p>Every file is checked for size and integrity after it is written. Before any byte is cut from the archive, Windows Security and a size check run.</p>
+        </div>
+        <div class="adim">
+          <h3>Shrinks the archive</h3>
+          <p>The verified part is cut from the archive. Extracted files and the archive never sit on disk at full size at the same time.</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section class="bolum" id="features">
+    <div class="shell">
+      <div class="bolum-ust ortaya">
+        <p class="etiket">Features</p>
+        <h2>The quiet way to work with archives.</h2>
+        <p>BochaZip is not a pile of features. It is a tool that does the everyday work in one place and talks little.</p>
+      </div>
+      <div class="kartlar ortaya">
+        <article class="kart">
+          <span class="ikon" aria-hidden="true"><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"><path d="M3 7.5A1.5 1.5 0 0 1 4.5 6h4l2 2h9A1.5 1.5 0 0 1 21 9.5v8A1.5 1.5 0 0 1 19.5 19h-15A1.5 1.5 0 0 1 3 17.5z"/></svg></span>
+          <h3>Browse before you extract</h3>
+          <p>Open an archive like a folder, sort by column and search the whole thing. Space previews text, JSON, SVG and images without extracting them.</p>
+        </article>
+        <article class="kart">
+          <span class="ikon" aria-hidden="true"><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"><path d="M4 20h4L18.5 9.5a2.12 2.12 0 0 0-3-3L5 17z"/><path d="M13.5 6.5l3 3"/></svg></span>
+          <h3>Edit without unpacking</h3>
+          <p>Add, delete and rename files inside ZIP, 7z and tar archives. Ctrl+K reaches every command from the keyboard.</p>
+        </article>
+        <article class="kart">
+          <span class="ikon" aria-hidden="true"><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"><path d="M12 3l9 5-9 5-9-5z"/><path d="M3 13l9 5 9-5"/><path d="M3 17l9 5 9-5"/></svg></span>
+          <h3>Queue and right-click</h3>
+          <p>Several jobs run one after another. The Windows 11 right-click menu holds five actions; no administrator permission is needed.</p>
+        </article>
+        <article class="kart">
+          <span class="ikon" aria-hidden="true"><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"><path d="M4 12.5l5 5L20 6.5"/></svg></span>
+          <h3>Verify and recover</h3>
+          <p>The integrity check reads the archive from start to end and changes nothing. Recover what can be saved from a damaged zip into a separate folder.</p>
+        </article>
+        <article class="kart">
+          <span class="ikon" aria-hidden="true"><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"><rect x="4" y="10" width="16" height="10" rx="2"/><path d="M8 10V7a4 4 0 0 1 8 0v3"/></svg></span>
+          <h3>Password-protected archives</h3>
+          <p>Create ZIP and 7z archives with AES-256 and open protected ones. The optional password book is encrypted with Windows DPAPI.</p>
+        </article>
+        <article class="kart">
+          <span class="ikon" aria-hidden="true"><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"><path d="M12 3l7 3v5c0 5-3.5 8-7 9-3.5-1-7-4-7-9V6z"/><path d="M9 12l2 2 4-4"/></svg></span>
+          <h3>Quiet and private</h3>
+          <p>No telemetry, no account, no ads. Light, dark and system themes; Turkish and English interface.</p>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <section class="bolum bolum--dar">
+    <div class="shell">
+      <div class="bolum-ust ortaya">
+        <p class="etiket">Formats</p>
+        <h2>Reads widely, writes simply.</h2>
+        <p>The archive you downloaded is most likely on this list. Creation and editing stay on the three formats that cover everyday work.</p>
+      </div>
+      <div class="bicimler ortaya">
+        <div class="bicim">
+          <h3>Reads</h3>
+          <p>ZIP, ZIPX, 7z, RAR 4/5, TAR, GZ, XZ, BZ2, ZST, CAB, ISO/UDF, WIM, DMG, DEB, RPM, APK, JAR</p>
+        </div>
+        <div class="bicim">
+          <h3>Creates</h3>
+          <p>ZIP, 7z, TAR.GZ</p>
+        </div>
+        <div class="bicim">
+          <h3>Edits</h3>
+          <p>ZIP, 7z, TAR</p>
+        </div>
+        <div class="bicim">
+          <h3>Extracts in place</h3>
+          <p>ZIP/ZIP64, split ZIP, TAR, TAR.GZ, TAR.XZ, TAR.ZST, 7z, non-solid RAR</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section class="bolum" id="screens">
+    <div class="shell">
+      <div class="bolum-ust ortaya">
+        <p class="etiket">Screens</p>
+        <h2>Simple because you use it, not because you look at it.</h2>
+        <p>One accent, light and dark themes, a calm layout. Every screen answers the same question: what is happening now?</p>
+      </div>
+      <div class="galeri ortaya">
+        <figure><img src="../img/en/ekran-01.webp" width="1920" height="1080" loading="lazy" alt="In-place extraction: the archive shrinks as it extracts when the disk is short on space."></figure>
+        <figure><img src="../img/en/ekran-02.webp" width="1920" height="1080" loading="lazy" alt="Look before extracting: browse the archive like a folder and preview with Space."></figure>
+        <figure><img src="../img/en/ekran-03.webp" width="1920" height="1080" loading="lazy" alt="Edit without unpacking: add files to ZIP, 7z and tar archives, with the Ctrl+K command palette."></figure>
+        <figure><img src="../img/en/ekran-04.webp" width="1920" height="1080" loading="lazy" alt="Creating a password-protected archive with AES-256."></figure>
+        <figure><img src="../img/en/ekran-05.webp" width="1920" height="1080" loading="lazy" alt="Integrity check result: damaged files listed in advance."></figure>
+        <figure><img src="../img/en/ekran-06.webp" width="1920" height="1080" loading="lazy" alt="Recovery result from a damaged zip archive."></figure>
+      </div>
+    </div>
+  </section>
+
+  <section class="bolum koyu-bant">
+    <div class="shell guvenlik-izgara ortaya">
+      <div class="bolum-yazi">
+        <p class="etiket">Privacy and security</p>
+        <h2>Your files never leave your <em>computer.</em></h2>
+        <p>BochaZip works offline. Names inside an archive cannot write outside the destination folder, symbolic links are never created and suspicious expansions stop with a warning.</p>
+        <p style="margin-top:22px"><a href="../gizlilik/">Read the privacy policy</a></p>
+      </div>
+      <ul class="guvenlik-liste">
+        <li><strong>Collects nothing</strong>No account, telemetry, ads or trackers.</li>
+        <li><strong>Stays in its lane</strong>Zip slip and symbolic links are rejected; long paths are supported.</li>
+        <li><strong>Bomb gate</strong>Suspicious expansion ratios and sizes stop with a warning.</li>
+        <li><strong>Local scan</strong>Scans with Windows Security before extracting and preserves the Mark of the Web.</li>
+      </ul>
+    </div>
+  </section>
+
+  <section class="cta">
+    <div class="shell ortaya">
+      <p class="etiket">Trial and purchase</p>
+      <h2>Buy once, use it always.</h2>
+      <p>Try everything for 7 days. After the trial you can still open archives and look inside; to extract and create, buy it once. No subscription, no ads.</p>
+      <div class="dugme-satiri">
+        <a class="dugme" href="https://apps.microsoft.com/detail/9nf94330sr72">
+          <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 3v12"/><path d="M7 10l5 5 5-5"/><path d="M4 20h16"/></svg>
+          Open in Microsoft Store
+        </a>
+        <a class="dugme dugme--cizgi" href="#features">Read the features</a>
+      </div>
+      <p class="not">One-time purchase · 5 computers · Lifetime updates · Price on Microsoft Store</p>
+    </div>
+  </section>
+
+  <section class="bolum" id="faq">
+    <div class="shell">
+      <div class="bolum-ust ortaya">
+        <p class="etiket">FAQ</p>
+        <h2>Questions that stay with you.</h2>
+      </div>
+      <div class="sss ortaya">
+        <details>
+          <summary>Does in-place extraction work on every archive?</summary>
+          <p>It works on ZIP archives without a password that are not split, when the archive and the destination are on the same drive. ZIP/ZIP64, split ZIP, TAR, TAR.GZ, TAR.XZ, TAR.ZST, multi-block 7z and non-solid RAR are supported. When it cannot be used, the app says so and offers a normal extraction.</p>
+        </details>
+        <details>
+          <summary>What happens if the power goes out?</summary>
+          <p>The job is written to a journal. Every file is verified after it is written; before any byte is cut from the archive, size and Windows Security checks run. After an interruption the job resumes where it stopped or the archive returns to its intact state.</p>
+        </details>
+        <details>
+          <summary>Are my files sent anywhere?</summary>
+          <p>No. BochaZip works offline and contains no telemetry, account, ads or trackers. Archives and the files inside them never leave your computer.</p>
+        </details>
+        <details>
+          <summary>Which formats does it open?</summary>
+          <p>ZIP, ZIPX, 7z, RAR 4/5, TAR, GZ, XZ, BZ2, ZST, CAB, ISO/UDF, WIM, DMG, DEB, RPM, APK and JAR. It creates ZIP, 7z and TAR.GZ and edits inside ZIP, 7z and TAR.</p>
+        </details>
+        <details>
+          <summary>Can it create RAR archives?</summary>
+          <p>No. RAR is read-only: it lists, extracts selectively, verifies and can extract in place. Creation and editing are for ZIP, 7z and TAR.</p>
+        </details>
+        <details>
+          <summary>What happens when the trial ends?</summary>
+          <p>You can still open archives and look inside. To extract, create and edit, buy it once. There is no subscription.</p>
+        </details>
+      </div>
+    </div>
+  </section>
+
+</main>
+
+<footer class="alt">
+  <div class="shell">
+    <div class="alt-ic">
+      <div class="alt-marka">
+        <img src="../img/simge.svg" width="34" height="34" alt="">
+        <div>
+          <strong>BochaZip</strong>
+          <span>A Günay Studio product</span>
+        </div>
+      </div>
+      <nav class="alt-baglar" aria-label="Footer">
+        <a href="https://apps.microsoft.com/detail/9nf94330sr72">Microsoft Store</a>
+        <a href="../gizlilik/">Privacy</a>
+        <a href="/">Günay Studio</a>
+        <a href="https://github.com/yusufgunay-esq">GitHub</a>
+      </nav>
+    </div>
+    <div class="alt-satir">
+      <span>© 2026 GÜNAY · All rights reserved.</span>
+      <span>Made by Yusuf GÜNAY · This page sets no cookies.</span>
+    </div>
+  </div>
+</footer>
+
+<script type="module" src="../site.mjs"></script>
+</body>
+</html>

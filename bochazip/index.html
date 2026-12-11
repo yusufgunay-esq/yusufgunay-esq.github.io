@@ -1,0 +1,448 @@
+<!doctype html>
+<html lang="tr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>BochaZip · Yer dar olsa da açar | Windows arşiv aracı</title>
+<meta name="description" content="BochaZip arşivi açarken küçültür: çıkan dosya arşivden düşer, ikinci kopya için yer istemez. ZIP, 7z, RAR, CAB ve ISO açar. Windows 11, çevrimdışı.">
+<link rel="canonical" href="https://yusufgunay-esq.github.io/bochazip/">
+<link rel="alternate" hreflang="tr" href="https://yusufgunay-esq.github.io/bochazip/">
+<link rel="alternate" hreflang="en" href="https://yusufgunay-esq.github.io/bochazip/en/">
+<link rel="alternate" hreflang="x-default" href="https://yusufgunay-esq.github.io/bochazip/">
+<meta property="og:title" content="BochaZip · Yer dar olsa da açar">
+<meta property="og:description" content="Arşiv açılırken küçülür. 100 GB boş diskte 70 GB'lık bir zip'i, ikinci bir kopya istemeden açar. Windows 11 için sakin arşiv aracı.">
+<meta property="og:type" content="website">
+<meta property="og:url" content="https://yusufgunay-esq.github.io/bochazip/">
+<meta property="og:site_name" content="Günay Studio">
+<meta property="og:locale" content="tr_TR">
+<meta property="og:locale:alternate" content="en_US">
+<meta property="og:image" content="https://yusufgunay-esq.github.io/bochazip/og.png">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="theme-color" content="#fafaf8">
+<link rel="icon" href="img/simge.svg" type="image/svg+xml">
+<link rel="apple-touch-icon" href="img/simge.svg">
+<link rel="stylesheet" href="stil.css">
+<noscript><style>.ortaya { opacity: 1 !important; transform: none !important; }</style></noscript>
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@graph": [
+    {
+      "@type": "SoftwareApplication",
+      "name": "BochaZip",
+      "url": "https://yusufgunay-esq.github.io/bochazip/",
+      "description": "BochaZip açar ve arşivi açarken küçültür: çıkan dosya arşivden düşer, böylece ikinci bir kopya için yer gerekmez. ZIP, 7z, RAR, CAB, ISO, TAR, GZ, XZ, BZ2 ve ZST açar; ZIP, 7z ve TAR.GZ oluşturur.",
+      "applicationCategory": "UtilitiesApplication",
+      "applicationSubCategory": "File Compression",
+      "operatingSystem": "Windows 10, Windows 11",
+      "inLanguage": ["tr", "en"],
+      "downloadUrl": "https://apps.microsoft.com/detail/9nf94330sr72",
+      "installUrl": "https://apps.microsoft.com/detail/9nf94330sr72",
+      "image": "https://yusufgunay-esq.github.io/bochazip/og.png",
+      "screenshot": [
+        "https://yusufgunay-esq.github.io/bochazip/img/tr/ekran-01.webp",
+        "https://yusufgunay-esq.github.io/bochazip/img/tr/ekran-02.webp",
+        "https://yusufgunay-esq.github.io/bochazip/img/tr/ekran-03.webp"
+      ],
+      "publisher": {
+        "@type": "Organization",
+        "name": "GÜNAY",
+        "url": "https://yusufgunay-esq.github.io/"
+      },
+      "offers": {
+        "@type": "Offer",
+        "url": "https://apps.microsoft.com/detail/9nf94330sr72",
+        "availability": "https://schema.org/InStock"
+      }
+    },
+    {
+      "@type": "FAQPage",
+      "mainEntity": [
+        {
+          "@type": "Question",
+          "name": "Yerinde açma her arşivde çalışır mı?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Parolasız ve bölünmemiş ZIP arşivlerinde, arşivle hedef aynı sürücüdeyken çalışır. ZIP/ZIP64, bölünmüş ZIP, TAR, TAR.GZ, TAR.XZ, TAR.ZST, çok bloklu 7z ve katı olmayan RAR desteklenir. Olmadığı durumda uygulama söyler ve normal çıkarmayı önerir."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Elektrik kesilirse ne olur?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "İş günlüğe yazılır. Her dosya yazıldıktan sonra doğrulanır; arşivden bayt kesilmeden önce boyut ve Windows Güvenliği kontrolü yapılır. Kesinti sonrası iş kaldığı yerden sürer ya da arşiv sağlam hâline döner."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Dosyalarım bir yere gönderiliyor mu?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Hayır. BochaZip çevrimdışı çalışır; telemetri, hesap, reklam ve izleyici içermez. Arşivler ve içindeki dosyalar bilgisayardan çıkmaz."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Hangi biçimleri açar?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "ZIP, ZIPX, 7z, RAR 4/5, TAR, GZ, XZ, BZ2, ZST, CAB, ISO/UDF, WIM, DMG, DEB, RPM, APK ve JAR. ZIP, 7z ve TAR.GZ oluşturur; ZIP, 7z ve TAR içinde düzenleme yapar."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "RAR oluşturabilir mi?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Hayır. RAR salt okunur: listeler, seçmeli çıkarır, doğrular ve yerinde açabilir. Oluşturma ve düzenleme ZIP, 7z ve TAR içindir."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Deneme bitince ne olur?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Arşivleri açıp içine bakmaya devam edersiniz. Çıkarmak, oluşturmak ve düzenlemek için bir kez satın alırsınız. Abonelik yoktur."
+          }
+        }
+      ]
+    }
+  ]
+}
+</script>
+</head>
+<body>
+
+<a class="gizli" href="#icerik">İçeriğe geç</a>
+
+<header class="ust">
+  <div class="shell ust-ic">
+    <a class="studyo" href="/" aria-label="Günay Studio ana sayfa">
+      <img src="/marka/g-isaret.svg" width="24" height="24" alt="">
+      <span>Günay Studio</span>
+    </a>
+    <span class="bolu" aria-hidden="true">/</span>
+    <a class="urun-ad" href="/bochazip/">BochaZip</a>
+    <nav class="ust-gezin" aria-label="Sayfa">
+      <a href="#nasil">Nasıl çalışır</a>
+      <a href="#ozellikler">Özellikler</a>
+      <a href="#ekranlar">Ekranlar</a>
+      <a href="#sss">SSS</a>
+    </nav>
+    <div class="ust-sag">
+      <a class="dil" href="en/" lang="en" hreflang="en">EN</a>
+      <a class="dugme dugme--kucuk" href="https://apps.microsoft.com/detail/9nf94330sr72">Store'dan indir</a>
+    </div>
+  </div>
+</header>
+
+<main id="icerik">
+
+  <section class="acilis">
+    <div class="shell acilis-izgara">
+      <div class="acilis-yazi">
+        <p class="ust-yazi"><span class="nokta" aria-hidden="true"></span> Windows 11 için arşiv aracı</p>
+        <h1>Yer dar olsa da <em>açar.</em></h1>
+        <p class="giris">Diskinizde 100 GB boş yer var, açmak istediğiniz zip 70 GB. BochaZip arşivi açarken küçültür: çıkan dosya arşivden düşer. İkinci bir kopya için yer istemez.</p>
+        <div class="dugme-satiri">
+          <a class="dugme" href="https://apps.microsoft.com/detail/9nf94330sr72">
+            <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 3v12"/><path d="M7 10l5 5 5-5"/><path d="M4 20h16"/></svg>
+            Microsoft Store'dan indir
+          </a>
+          <a class="dugme dugme--cizgi" href="#yer-hesabi">Yer hesabını dene</a>
+        </div>
+        <p class="not">7 gün tam deneme · Tek seferlik satın alma · Abonelik yok</p>
+      </div>
+      <figure class="pencere">
+        <picture>
+          <source srcset="img/tr/ana-koyu.webp" media="(prefers-color-scheme: dark)">
+          <img src="img/tr/ana-acik.webp" width="1920" height="1200" alt="BochaZip ana ekranı: arşiv bırakma alanı, yer haritası ve son arşivler." fetchpriority="high">
+        </picture>
+      </figure>
+    </div>
+  </section>
+
+  <div class="serit" aria-hidden="true">
+    <div class="shell">ZIP · 7z · RAR · CAB · ISO · TAR · GZ · XZ · BZ2 · ZST · WIM · DMG · APK · JAR</div>
+  </div>
+
+  <section class="bolum" id="yer-hesabi">
+    <div class="shell izgara-2 ortaya">
+      <div class="bolum-yazi">
+        <p class="etiket">Yer hesabı</p>
+        <h2>Açmadan önce, sığıp sığmayacağını bilin.</h2>
+        <p>Arşiv boyutunu ve boş alanı kendiniz seçin. Sıradan bir araç arşivin bir kopyasını daha ister; BochaZip aynı arşivi kendi içinde tüketir.</p>
+        <ul class="ince-liste">
+          <li>Yer haritası işe başlamadan boş alanı ve gereken yeri gösterir.</li>
+          <li>Sığmayacaksa uygulama söyler, yarım işe başlamaz.</li>
+          <li>Yerinde açma aynı sürücüde, parolasız ve bölünmemiş ZIP arşivlerinde çalışır.</li>
+        </ul>
+      </div>
+
+      <div class="hesap" id="hesap">
+        <div class="hesap-ust">
+          <div class="hesap-girdi">
+            <label for="arsiv">Arşiv boyutu <output id="arsiv-deger" for="arsiv">70 GB</output></label>
+            <input id="arsiv" type="range" min="10" max="140" step="1" value="70" aria-label="Arşiv boyutu, gigabayt">
+          </div>
+          <div class="hesap-girdi">
+            <label for="bos">Boş alan <output id="bos-deger" for="bos">100 GB</output></label>
+            <input id="bos" type="range" min="20" max="200" step="1" value="100" aria-label="Boş alan, gigabayt">
+          </div>
+        </div>
+
+        <div class="karsilastirma">
+          <div class="satir">
+            <div class="satir-ust">
+              <span class="satir-ad">Sıradan araç</span>
+              <span class="hukum" id="normal-hukum" aria-live="polite">Yetmez · 40 GB eksik</span>
+            </div>
+            <div class="bar" id="normal-bar" role="img" aria-label="Sıradan araç 140 GB ister, 100 GB boş alan var.">
+              <div class="bar-dilim bar-arsiv" id="normal-arsiv"></div>
+              <div class="bar-dilim bar-dosya" id="normal-dosya"></div>
+            </div>
+            <p class="satir-alt">Arşiv ve açılan dosyalar: <span id="normal-gerek">140 GB</span></p>
+          </div>
+
+          <div class="satir">
+            <div class="satir-ust">
+              <span class="satir-ad">BochaZip</span>
+              <span class="hukum" id="bocha-hukum" aria-live="polite">Sığar · 30 GB boş kalır</span>
+            </div>
+            <div class="bar" id="bocha-bar" role="img" aria-label="BochaZip en fazla 70 GB ister, 100 GB boş alan var.">
+              <div class="bar-dilim bar-arsiv" id="bocha-arsiv"></div>
+              <div class="bar-dilim bar-dosya" id="bocha-dosya"></div>
+            </div>
+            <p class="satir-alt">Arşiv açılırken küçülür, toplam hiç büyümez: <span id="bocha-gerek">70 GB</span></p>
+          </div>
+        </div>
+
+        <div class="hesap-alt">
+          <button class="dugme dugme--kucuk dugme--cizgi" id="oynat" type="button">
+            <svg width="14" height="14" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M8 5.5v13l11-6.5z"/></svg>
+            Oynat
+          </button>
+          <div class="lejant" aria-hidden="true">
+            <span class="lejant-arsiv">Arşiv</span>
+            <span class="lejant-dosya">Açılan dosyalar</span>
+            <span class="lejant-bos">Boş</span>
+          </div>
+        </div>
+
+        <p class="not">Yerinde açma parolasız, bölünmemiş ZIP arşivlerinde ve arşivle hedef aynı sürücüdeyken çalışır. Diğer durumlarda uygulama bunu söyler ve normal çıkarmayı önerir.</p>
+      </div>
+    </div>
+  </section>
+
+  <section class="bolum" id="nasil">
+    <div class="shell">
+      <div class="bolum-ust ortaya">
+        <p class="etiket">Nasıl çalışır</p>
+        <h2>Üç adımda yer kazanır.</h2>
+        <p>Arşivden bir şey silinmeden önce yazılan dosya doğrulanır. İş yarıda kalırsa arşiv sağlam hâline döner ya da kaldığı yerden sürer.</p>
+      </div>
+      <div class="adimlar ortaya">
+        <div class="adim">
+          <h3>Ölçer</h3>
+          <p>Yer haritası diskteki boş alanı, açılımın ne kadar yer tutacağını ve yerinde açmanın ne kazandıracağını işe başlamadan gösterir.</p>
+        </div>
+        <div class="adim">
+          <h3>Yazar ve doğrular</h3>
+          <p>Her dosya çıkarıldıktan sonra boyutu ve sağlamlığı denetlenir. Arşivden bayt kesilmeden önce Windows Güvenliği ve boyut kontrolü yapılır.</p>
+        </div>
+        <div class="adim">
+          <h3>Arşivi küçültür</h3>
+          <p>Doğrulanan bölüm arşivden düşer. Böylece açılan dosyalarla arşiv aynı anda tam boyutta diskte durmaz.</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section class="bolum" id="ozellikler">
+    <div class="shell">
+      <div class="bolum-ust ortaya">
+        <p class="etiket">Özellikler</p>
+        <h2>Arşivle çalışmanın sakin yolu.</h2>
+        <p>BochaZip yeni bir özellik kalabalığı değil, her gün yapılan işleri tek yerde ve az konuşarak yapan bir araç.</p>
+      </div>
+      <div class="kartlar ortaya">
+        <article class="kart">
+          <span class="ikon" aria-hidden="true"><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"><path d="M3 7.5A1.5 1.5 0 0 1 4.5 6h4l2 2h9A1.5 1.5 0 0 1 21 9.5v8A1.5 1.5 0 0 1 19.5 19h-15A1.5 1.5 0 0 1 3 17.5z"/></svg></span>
+          <h3>Açmadan gezin</h3>
+          <p>Arşivi klasör gibi açın, sütuna göre sıralayın, tüm arşivde arayın. Boşluk tuşu metni, JSON, SVG ve resmi çıkarmadan gösterir.</p>
+        </article>
+        <article class="kart">
+          <span class="ikon" aria-hidden="true"><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"><path d="M4 20h4L18.5 9.5a2.12 2.12 0 0 0-3-3L5 17z"/><path d="M13.5 6.5l3 3"/></svg></span>
+          <h3>Açmadan düzenleyin</h3>
+          <p>ZIP, 7z ve tar arşivlerine dosya ekleyin, silin, adını değiştirin. Ctrl+K her komuta klavyeden ulaştırır.</p>
+        </article>
+        <article class="kart">
+          <span class="ikon" aria-hidden="true"><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"><path d="M12 3l9 5-9 5-9-5z"/><path d="M3 13l9 5 9-5"/><path d="M3 17l9 5 9-5"/></svg></span>
+          <h3>Kuyruk ve sağ tık</h3>
+          <p>Birden çok iş sırayla yürür. Windows 11'in üst sağ tık menüsünde beş işlem hazırdır; yönetici izni gerekmez.</p>
+        </article>
+        <article class="kart">
+          <span class="ikon" aria-hidden="true"><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"><path d="M4 12.5l5 5L20 6.5"/></svg></span>
+          <h3>Doğrula ve kurtar</h3>
+          <p>Bütünlük denetimi arşivi baştan sona okur ve hiçbir şeyi değiştirmez. Bozuk zip'ten kurtarılabilen dosyalar ayrı klasöre çıkar.</p>
+        </article>
+        <article class="kart">
+          <span class="ikon" aria-hidden="true"><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"><rect x="4" y="10" width="16" height="10" rx="2"/><path d="M8 10V7a4 4 0 0 1 8 0v3"/></svg></span>
+          <h3>Parolalı arşiv</h3>
+          <p>AES-256 ile parolalı ZIP ve 7z oluşturun, parolalı arşivleri açın. Parola Defteri isteğe bağlı ve Windows DPAPI ile şifreli.</p>
+        </article>
+        <article class="kart">
+          <span class="ikon" aria-hidden="true"><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"><path d="M12 3l7 3v5c0 5-3.5 8-7 9-3.5-1-7-4-7-9V6z"/><path d="M9 12l2 2 4-4"/></svg></span>
+          <h3>Sade ve özel</h3>
+          <p>Telemetri yok, hesap yok, reklam yok. Açık, koyu ve sistem teması; Türkçe ve İngilizce arayüz.</p>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <section class="bolum bolum--dar">
+    <div class="shell">
+      <div class="bolum-ust ortaya">
+        <p class="etiket">Biçimler</p>
+        <h2>Geniş okur, sade yazar.</h2>
+        <p>İndirdiğiniz arşiv büyük olasılıkla bu listede. Oluşturma ve düzenleme, günlük işlerin çoğunu karşılayan üç biçimde kalır.</p>
+      </div>
+      <div class="bicimler ortaya">
+        <div class="bicim">
+          <h3>Okur</h3>
+          <p>ZIP, ZIPX, 7z, RAR 4/5, TAR, GZ, XZ, BZ2, ZST, CAB, ISO/UDF, WIM, DMG, DEB, RPM, APK, JAR</p>
+        </div>
+        <div class="bicim">
+          <h3>Yazar</h3>
+          <p>ZIP, 7z, TAR.GZ</p>
+        </div>
+        <div class="bicim">
+          <h3>Düzenler</h3>
+          <p>ZIP, 7z, TAR</p>
+        </div>
+        <div class="bicim">
+          <h3>Yerinde açar</h3>
+          <p>ZIP/ZIP64, bölünmüş ZIP, TAR, TAR.GZ, TAR.XZ, TAR.ZST, 7z, katı olmayan RAR</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section class="bolum" id="ekranlar">
+    <div class="shell">
+      <div class="bolum-ust ortaya">
+        <p class="etiket">Ekranlar</p>
+        <h2>Bakmak için değil, kullanmak için sade.</h2>
+        <p>Tek vurgu rengi, açık ve koyu tema, sakin bir düzen. Her ekran aynı soruya cevap verir: şimdi ne oluyor?</p>
+      </div>
+      <div class="galeri ortaya">
+        <figure><img src="img/tr/ekran-01.webp" width="1920" height="1080" loading="lazy" alt="Yerinde açma: diskte az yer varken arşiv açıldıkça küçülür."></figure>
+        <figure><img src="img/tr/ekran-02.webp" width="1920" height="1080" loading="lazy" alt="Çıkarmadan önce bakma: arşivi klasör gibi gezinme ve Boşluk tuşuyla önizleme."></figure>
+        <figure><img src="img/tr/ekran-03.webp" width="1920" height="1080" loading="lazy" alt="Açmadan düzenleme: ZIP, 7z ve tar arşivine dosya ekleme ve Ctrl+K komut paleti."></figure>
+        <figure><img src="img/tr/ekran-04.webp" width="1920" height="1080" loading="lazy" alt="Parolalı arşiv oluşturma, AES-256."></figure>
+        <figure><img src="img/tr/ekran-05.webp" width="1920" height="1080" loading="lazy" alt="Bütünlük denetimi sonucu: bozuk dosyalar önceden listelenir."></figure>
+        <figure><img src="img/tr/ekran-06.webp" width="1920" height="1080" loading="lazy" alt="Bozuk zip arşivinden kurtarma sonucu."></figure>
+      </div>
+    </div>
+  </section>
+
+  <section class="bolum koyu-bant">
+    <div class="shell guvenlik-izgara ortaya">
+      <div class="bolum-yazi">
+        <p class="etiket">Gizlilik ve güvenlik</p>
+        <h2>Dosyalarınız bilgisayarınızdan <em>çıkmaz.</em></h2>
+        <p>BochaZip çevrimdışı çalışır. Arşivdeki adlar hedef klasörün dışına yazamaz, simgesel bağlantı oluşturulmaz, şüpheli açılımlar uyarıyla durur.</p>
+        <p style="margin-top:22px"><a href="gizlilik/">Gizlilik ilkesinin tamamı</a></p>
+      </div>
+      <ul class="guvenlik-liste">
+        <li><strong>Veri toplamaz</strong>Hesap, telemetri, reklam ve izleyici yok.</li>
+        <li><strong>Yol dışına yazmaz</strong>Zip slip ve simgesel bağlantı reddedilir; uzun yollar desteklenir.</li>
+        <li><strong>Bomba kapısı</strong>Şüpheli açılım oranı ve boyut uyarıyla durdurulur.</li>
+        <li><strong>Yerel tarama</strong>Açmadan önce Windows Güvenliği ile tarar; MotW bilgisini korur.</li>
+      </ul>
+    </div>
+  </section>
+
+  <section class="cta">
+    <div class="shell ortaya">
+      <p class="etiket">Deneme ve satın alma</p>
+      <h2>Bir kez satın alın, hep kullanın.</h2>
+      <p>7 gün her şeyiyle deneyin. Deneme bitince arşivleri açıp içine bakmaya devam edersiniz; çıkarmak ve oluşturmak için bir kez satın alırsınız. Abonelik yok, reklam yok.</p>
+      <div class="dugme-satiri">
+        <a class="dugme" href="https://apps.microsoft.com/detail/9nf94330sr72">
+          <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 3v12"/><path d="M7 10l5 5 5-5"/><path d="M4 20h16"/></svg>
+          Microsoft Store'da aç
+        </a>
+        <a class="dugme dugme--cizgi" href="#ozellikler">Özellikleri oku</a>
+      </div>
+      <p class="not">Tek seferlik satın alma · 5 bilgisayar · Ömür boyu güncelleme · Fiyat Microsoft Store'da</p>
+    </div>
+  </section>
+
+  <section class="bolum" id="sss">
+    <div class="shell">
+      <div class="bolum-ust ortaya">
+        <p class="etiket">Sık sorulanlar</p>
+        <h2>Akılda kalan sorular.</h2>
+      </div>
+      <div class="sss ortaya">
+        <details>
+          <summary>Yerinde açma her arşivde çalışır mı?</summary>
+          <p>Parolasız ve bölünmemiş ZIP arşivlerinde, arşivle hedef aynı sürücüdeyken çalışır. ZIP/ZIP64, bölünmüş ZIP, TAR, TAR.GZ, TAR.XZ, TAR.ZST, çok bloklu 7z ve katı olmayan RAR desteklenir. Olmadığı durumda uygulama söyler ve normal çıkarmayı önerir.</p>
+        </details>
+        <details>
+          <summary>Elektrik kesilirse ne olur?</summary>
+          <p>İş günlüğe yazılır. Her dosya yazıldıktan sonra doğrulanır; arşivden bayt kesilmeden önce boyut ve Windows Güvenliği kontrolü yapılır. Kesinti sonrası iş kaldığı yerden sürer ya da arşiv sağlam hâline döner.</p>
+        </details>
+        <details>
+          <summary>Dosyalarım bir yere gönderiliyor mu?</summary>
+          <p>Hayır. BochaZip çevrimdışı çalışır; telemetri, hesap, reklam ve izleyici içermez. Arşivler ve içindeki dosyalar bilgisayardan çıkmaz.</p>
+        </details>
+        <details>
+          <summary>Hangi biçimleri açar?</summary>
+          <p>ZIP, ZIPX, 7z, RAR 4/5, TAR, GZ, XZ, BZ2, ZST, CAB, ISO/UDF, WIM, DMG, DEB, RPM, APK ve JAR. ZIP, 7z ve TAR.GZ oluşturur; ZIP, 7z ve TAR içinde düzenleme yapar.</p>
+        </details>
+        <details>
+          <summary>RAR oluşturabilir mi?</summary>
+          <p>Hayır. RAR salt okunur: listeler, seçmeli çıkarır, doğrular ve yerinde açabilir. Oluşturma ve düzenleme ZIP, 7z ve TAR içindir.</p>
+        </details>
+        <details>
+          <summary>Deneme bitince ne olur?</summary>
+          <p>Arşivleri açıp içine bakmaya devam edersiniz. Çıkarmak, oluşturmak ve düzenlemek için bir kez satın alırsınız. Abonelik yoktur.</p>
+        </details>
+      </div>
+    </div>
+  </section>
+
+</main>
+
+<footer class="alt">
+  <div class="shell">
+    <div class="alt-ic">
+      <div class="alt-marka">
+        <img src="img/simge.svg" width="34" height="34" alt="">
+        <div>
+          <strong>BochaZip</strong>
+          <span>Günay Studio'nun bir ürünü</span>
+        </div>
+      </div>
+      <nav class="alt-baglar" aria-label="Alt bağlantılar">
+        <a href="https://apps.microsoft.com/detail/9nf94330sr72">Microsoft Store</a>
+        <a href="gizlilik/">Gizlilik</a>
+        <a href="/">Günay Studio</a>
+        <a href="https://github.com/yusufgunay-esq">GitHub</a>
+      </nav>
+    </div>
+    <div class="alt-satir">
+      <span>© 2026 GÜNAY · Tüm hakları saklıdır.</span>
+      <span>Yapımcı Yusuf GÜNAY · Bu sayfa çerez kullanmaz.</span>
+    </div>
+  </div>
+</footer>
+
+<script type="module" src="site.mjs"></script>
+</body>
+</html>
