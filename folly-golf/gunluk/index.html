@@ -1,0 +1,139 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Folly Golf · Development log · Günay Studio</title>
+<meta name="description" content="Dated entries from the Folly Golf workshop: course genomes, the recipe engine, the 18-hole tour, the URP look of eleven worlds, and the first signature obstacles.">
+<link rel="canonical" href="https://yusufgunay-esq.github.io/folly-golf/gunluk/">
+<meta property="og:title" content="Folly Golf · Development log">
+<meta property="og:description" content="Dated entries from the Folly Golf workshop. Additions, not announcements.">
+<meta property="og:type" content="website">
+<meta property="og:url" content="https://yusufgunay-esq.github.io/folly-golf/gunluk/">
+<meta property="og:site_name" content="Günay Studio">
+<meta property="og:image" content="https://yusufgunay-esq.github.io/folly-golf/og.png">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="theme-color" content="#F5F2EB">
+<link rel="icon" href="/favicon.svg">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:wght@400;500&family=Inter:wght@400;500&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="/oyunlar.css">
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "Blog",
+  "name": "Folly Golf development log",
+  "url": "https://yusufgunay-esq.github.io/folly-golf/gunluk/",
+  "description": "Dated entries from the Folly Golf workshop.",
+  "publisher": { "@type": "Organization", "name": "Günay Studio", "url": "https://yusufgunay-esq.github.io/" }
+}
+</script>
+</head>
+<body class="folly-game">
+<a class="gizli" href="#ana">Skip to content</a>
+<header class="ust">
+  <a class="ust-marka" href="/" aria-label="Günay Studio home">
+    <img src="/marka/g-isaret.svg" alt="" width="26" height="26">
+    <span class="ust-ad">Günay Studio</span>
+  </a>
+  <nav aria-label="Main">
+    <a href="/#games">Games</a>
+    <a href="/#apps">Applications</a>
+    <a href="/#contact">Contact</a>
+  </nav>
+</header>
+<main id="ana">
+  <section class="oyun-acilis">
+    <div class="shell" style="max-width:860px">
+      <p class="ust-yazi">Folly Golf · Development log</p>
+      <h1>The record.</h1>
+      <p class="acilis-metin">Dated entries from the workshop. Each entry asks for a claim and reports it; nothing here promises a date it cannot keep.</p>
+      <div class="dugme-satiri">
+        <a class="dugme-cizgi" href="/folly-golf/">← Back to Folly Golf</a>
+      </div>
+    </div>
+  </section>
+
+  <section class="bolum" style="padding-top:0">
+    <div class="shell">
+      <div class="gunluk">
+        <article class="gunluk-satir">
+          <p class="k-tarih">10 December 2026</p>
+          <div>
+            <h3>Course genomes</h3>
+            <p>The seed engine grew a shape layer: craters, mounds, banked corners and grooves, each tile split in four with its own walls. Eleven worlds kept their recipes, and an internal level card now scores every generated course on height variety, slopes and routing instead of trusting the eye.</p>
+            <p class="k-etiketler">Engine · Courses</p>
+          </div>
+        </article>
+        <article class="gunluk-satir">
+          <p class="k-tarih">6 December 2026</p>
+          <div>
+            <h3>Recipes instead of layouts</h3>
+            <p>A recipe engine now lays out eighteen holes from a fixed seed table, so the same seed always produces the same tour. Painted kits and painted obstacles replaced the placeholders, and the old hand-placed decor was removed on purpose.</p>
+            <p class="k-etiketler">Engine · Art</p>
+          </div>
+        </article>
+        <article class="gunluk-satir">
+          <p class="k-tarih">30 November 2026</p>
+          <div>
+            <h3>A full tour on one chain</h3>
+            <p>The eighteen-hole course is playable end to end. Neighbouring holes stand in view at their real coordinates with three levels of detail, and the first hole builds in about seventy milliseconds.</p>
+            <p class="k-etiketler">Courses · Performance</p>
+          </div>
+        </article>
+        <article class="gunluk-satir">
+          <p class="k-tarih">29 November 2026</p>
+          <div>
+            <h3>Eleven worlds, one light</h3>
+            <p>Every world received URP lighting and a hand-built kit. The Giresun slice passed a palette audit measured against targets set on paper, not by eye.</p>
+            <p class="k-etiketler">Art · Worlds</p>
+          </div>
+        </article>
+        <article class="gunluk-satir">
+          <p class="k-tarih">28 November 2026</p>
+          <div>
+            <h3>Giresun, the vertical slice</h3>
+            <p>The first world merged with its course: tea garden, hedge, green and haze. Colour checks compare the render against fixed values, so a world cannot drift darker or bluer between builds.</p>
+            <p class="k-etiketler">Worlds · Art</p>
+          </div>
+        </article>
+        <article class="gunluk-satir">
+          <p class="k-tarih">26 November 2026</p>
+          <div>
+            <h3>Seven obstacles, three hooks</h3>
+            <p>Signature obstacle mechanics for the early worlds, written in pure C# so they can be tested without the engine. The course generator ran its first complete gate that day, which is why everything after it could be measured.</p>
+            <p class="k-etiketler">Mechanics · Tests</p>
+          </div>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <section class="bolum" style="padding-top:0">
+    <div class="shell">
+      <div class="band" data-reveal>
+        <div>
+          <h2>The tour starts in Giresun.</h2>
+          <p>When the first public build is ready, this page and the Google Play listing will say so first.</p>
+        </div>
+        <a class="dugme-fildisi" href="/folly-golf/">Folly Golf</a>
+      </div>
+    </div>
+  </section>
+</main>
+<footer id="contact" class="alt">
+  <img src="/marka/g-isaret.svg" alt="" width="22" height="22">
+  <nav aria-label="Contact">
+    <a href="https://www.linkedin.com/company/gunay-studio" rel="noopener">LinkedIn</a>
+    <a href="https://github.com/yusufgunay-esq" rel="noopener">GitHub</a>
+    <a href="/folly-golf/gizlilik/">Privacy</a>
+  </nav>
+  <p>© <span id="yil">2026</span> Günay Studio</p>
+</footer>
+<script src="https://cdn.jsdelivr.net/npm/gsap@3.12.5/dist/gsap.min.js" defer></script>
+<script src="https://cdn.jsdelivr.net/npm/gsap@3.12.5/dist/ScrollTrigger.min.js" defer></script>
+<script src="/oyunlar.js" defer></script>
+<script>document.getElementById('yil').textContent=new Date().getFullYear();</script>
+</body>
+</html>
