@@ -1,5 +1,17 @@
 User-agent: *
 Allow: /
 
+# Every sitemap of the studio. Crawlers read only the robots.txt at the host root,
+# so each product site (a project path of this host) is listed here.
 Sitemap: https://yusufgunay-esq.github.io/sitemap.xml
+Sitemap: https://yusufgunay-esq.github.io/socius/sitemap.xml
+Sitemap: https://yusufgunay-esq.github.io/sumru-site/sitemap.xml
+Sitemap: https://yusufgunay-esq.github.io/opcon-site/sitemap.xml
+Sitemap: https://yusufgunay-esq.github.io/divit-site/sitemap.xml
 Sitemap: https://yusufgunay-esq.github.io/bochazip-site/sitemap.xml
+Sitemap: https://yusufgunay-esq.github.io/kertik-site/sitemap.xml
+Sitemap: https://yusufgunay-esq.github.io/wend-site/sitemap.xml
+Sitemap: https://yusufgunay-esq.github.io/leucine-site/sitemap.xml
+Sitemap: https://yusufgunay-esq.github.io/kemankes-web/sitemap.xml
+Sitemap: https://yusufgunay-esq.github.io/ahali-site/sitemap.xml
+Sitemap: https://yusufgunay-esq.github.io/boykot/sitemap.xml
