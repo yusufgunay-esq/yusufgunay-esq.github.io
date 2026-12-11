@@ -1,0 +1,4 @@
+Fonts used on this site, served unmodified under the SIL Open Font License 1.1 (https://openfontlicense.org):
+
+- Inter, Copyright The Inter Project Authors (https://github.com/rsms/inter)
+- Newsreader, Copyright The Newsreader Project Authors (https://github.com/productiontype/Newsreader)
