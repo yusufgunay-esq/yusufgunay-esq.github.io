@@ -5,7 +5,7 @@
 ## Applications
 
 - [Divit](https://yusufgunay-esq.github.io/divit-site/): a calm, offline writing desk for Windows 10 and 11. Microsoft Store.
-- Tern: a light browser for Windows 11 built on the system web engine. Not yet released.
+- Tern: a light browser for Windows 11 built on the system web engine. Free for personal use; organizations buy a yearly [Organization License](https://yusufgunay-esq.github.io/pricing/) at 12 USD per device (400 TL in Türkiye, VAT excluded), with a 30-day trial and a 30-day money-back guarantee. Not yet released.
 - [OPCON](https://yusufgunay-esq.github.io/opcon-site/): a console for terminal coding agents, Windows and macOS.
 - [Wend](https://yusufgunay-esq.github.io/wend-site/): walking loops through quiet streets, offline maps, Android.
 - [Leucine](https://yusufgunay-esq.github.io/leucine-site/): a local-first protein tracker for Android.
@@ -19,12 +19,14 @@
 
 ## Policies
 
+- [Pricing](https://yusufgunay-esq.github.io/pricing/), [Terms of Service](https://yusufgunay-esq.github.io/terms/), [Refund Policy](https://yusufgunay-esq.github.io/refunds/), [Privacy Policy](https://yusufgunay-esq.github.io/privacy/). Payments are processed by Paddle.com as Merchant of Record.
+
 - [BochaZip privacy](https://yusufgunay-esq.github.io/bochazip-site/gizlilik/) (Turkish and English)
 - [Folly Golf privacy](https://yusufgunay-esq.github.io/folly-golf/gizlilik/) (Turkish and English)
 - [Ahali privacy](https://yusufgunay-esq.github.io/ahali/gizlilik/) (Turkish and English)
 
 ## Facts
 
-- Contact: [GitHub](https://github.com/yusufgunay-esq), [LinkedIn](https://www.linkedin.com/company/gunay-studio)
+- Contact: yusufgunay@gmail.com, [GitHub](https://github.com/yusufgunay-esq), [LinkedIn](https://www.linkedin.com/company/gunay-studio)
 - Data: the website sets no cookies and loads no trackers; pre-release game builds store data on-device only and make no network connections from game code.
 - Neither game has a release date, a price or a public build yet; the pages describe the current state of development.

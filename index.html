@@ -3,15 +3,20 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>Günay Studio · Applications, games and developer tools</title>
+<title>Günay Studio · Fast, private software for Windows and Android</title>
 <meta name="description" content="Günay Studio makes Windows and Android applications, games and developer tools that open fast, keep your data on your device and stay out of the way.">
-<meta name="theme-color" content="#F4F1EA">
+<meta name="theme-color" content="#F4F0E8" media="(prefers-color-scheme: light)">
+<meta name="theme-color" content="#0E110F" media="(prefers-color-scheme: dark)">
 <meta name="google-site-verification" content="KyDiI25N27gNNCZ3WsQI77eXSuaHNl5_mvlKF8_Jrg0">
 <link rel="canonical" href="https://yusufgunay-esq.github.io/">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="Günay Studio">
 <meta property="og:url" content="https://yusufgunay-esq.github.io/">
-<meta property="og:title" content="Günay Studio">
+<meta property="og:title" content="Günay Studio · Fast, private software">
 <meta property="og:description" content="Applications, games and developer tools that open fast and stay out of the way.">
-<meta property="og:image" content="https://yusufgunay-esq.github.io/marka/gunay-studio-kapak-1128x191.png">
+<meta property="og:image" content="https://yusufgunay-esq.github.io/assets/og.png">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
 <meta name="twitter:card" content="summary_large_image">
 <link rel="icon" href="marka/logo-efekt.svg" type="image/svg+xml">
 <link rel="preload" href="assets/fonts/newsreader-400-normal.woff2" as="font" type="font/woff2" crossorigin>
@@ -27,15 +32,36 @@
       "name": "Günay Studio",
       "url": "https://yusufgunay-esq.github.io/",
       "logo": "https://yusufgunay-esq.github.io/marka/gunay-studio-logo-400.png",
+      "email": "yusufgunay@gmail.com",
       "founder": { "@type": "Person", "name": "Yusuf Günay" },
-      "description": "A software house: Windows and Android applications, games and developer tools.",
+      "description": "A software studio making Windows and Android applications, games and developer tools that open fast and keep data on the device.",
       "sameAs": ["https://github.com/yusufgunay-esq", "https://www.linkedin.com/company/gunay-studio"]
+    },
+    {
+      "@type": "WebSite",
+      "@id": "https://yusufgunay-esq.github.io/#site",
+      "url": "https://yusufgunay-esq.github.io/",
+      "name": "Günay Studio",
+      "publisher": { "@id": "https://yusufgunay-esq.github.io/#studio" }
+    },
+    {
+      "@type": "SoftwareApplication",
+      "name": "Tern",
+      "operatingSystem": "Windows 11",
+      "applicationCategory": "BrowserApplication",
+      "description": "A light browser for Windows 11 that opens fast and blocks ads inside the engine. Free for personal use; organizations buy a yearly license.",
+      "offers": [
+        { "@type": "Offer", "name": "Personal", "price": "0", "priceCurrency": "USD" },
+        { "@type": "Offer", "name": "Organization License, per device per year", "price": "12", "priceCurrency": "USD", "url": "https://yusufgunay-esq.github.io/pricing/" }
+      ],
+      "publisher": { "@id": "https://yusufgunay-esq.github.io/#studio" }
     },
     {
       "@type": "SoftwareApplication",
       "name": "Divit",
       "operatingSystem": "Windows 10, Windows 11",
       "applicationCategory": "ProductivityApplication",
+      "downloadUrl": "https://apps.microsoft.com/detail/9PMPC54QC459",
       "url": "https://yusufgunay-esq.github.io/divit-site/",
       "publisher": { "@id": "https://yusufgunay-esq.github.io/#studio" }
     },
@@ -43,9 +69,33 @@
       "@type": "SoftwareApplication",
       "name": "BochaZip",
       "operatingSystem": "Windows 10, Windows 11",
-      "downloadUrl": "https://apps.microsoft.com/detail/9nf94330sr72",
       "applicationCategory": "UtilitiesApplication",
+      "downloadUrl": "https://apps.microsoft.com/detail/9nf94330sr72",
       "url": "https://yusufgunay-esq.github.io/bochazip-site/",
+      "publisher": { "@id": "https://yusufgunay-esq.github.io/#studio" }
+    },
+    {
+      "@type": "SoftwareApplication",
+      "name": "OPCON",
+      "operatingSystem": "Windows, macOS",
+      "applicationCategory": "DeveloperApplication",
+      "url": "https://yusufgunay-esq.github.io/opcon-site/",
+      "publisher": { "@id": "https://yusufgunay-esq.github.io/#studio" }
+    },
+    {
+      "@type": "MobileApplication",
+      "name": "Wend",
+      "operatingSystem": "Android",
+      "applicationCategory": "HealthApplication",
+      "url": "https://yusufgunay-esq.github.io/wend-site/",
+      "publisher": { "@id": "https://yusufgunay-esq.github.io/#studio" }
+    },
+    {
+      "@type": "MobileApplication",
+      "name": "Leucine",
+      "operatingSystem": "Android",
+      "applicationCategory": "HealthApplication",
+      "url": "https://yusufgunay-esq.github.io/leucine-site/",
       "publisher": { "@id": "https://yusufgunay-esq.github.io/#studio" }
     },
     {
@@ -71,42 +121,72 @@
 
 <header class="ust">
   <a class="marka" href="/" aria-label="Günay Studio, home">
-    <img src="marka/g-isaret.svg" alt="" width="28" height="28">
+    <img src="marka/g-isaret.svg" alt="" width="26" height="26">
     <span>Günay Studio</span>
   </a>
   <nav aria-label="Main">
     <a href="#work">Work</a>
     <a href="#games">Games</a>
-    <a href="#open-source">Open source</a>
-    <a href="#studio">Studio</a>
+    <a class="ikincil" href="#open-source">Open source</a>
+    <a class="nav-dugme" href="pricing/">Pricing</a>
   </nav>
 </header>
 
 <main>
   <section class="acilis" aria-labelledby="baslik">
-    <p class="etiket">Software house</p>
-    <h1 id="baslik">Software that opens fast and stays out of&nbsp;the&nbsp;way.</h1>
-    <p class="acilis-metin">Günay Studio makes applications for Windows and Android, games, and tools for developers. No account where none is needed, no trackers, nothing running when you are not using it.</p>
-    <dl class="sayilar">
-      <div><dt>Applications</dt><dd>8</dd></div>
-      <div><dt>Games in development</dt><dd>2</dd></div>
-      <div><dt>Open-source projects</dt><dd>4</dd></div>
-      <div><dt>Trackers on this site</dt><dd>0</dd></div>
-    </dl>
+    <div class="acilis-sol">
+      <p class="etiket">Independent software studio</p>
+      <h1 id="baslik">Software that opens fast and stays out of&nbsp;the&nbsp;way.</h1>
+      <p class="acilis-metin">Applications for Windows and Android, games, and tools for developers. No account where none is needed, no trackers, nothing running when you are not using it.</p>
+      <div class="acilis-eylem">
+        <a class="dugme" href="#work">See the work</a>
+        <a class="bag" href="pricing/">Licenses for organizations</a>
+      </div>
+      <p class="olcer" aria-label="This page loaded without any tracker">
+        <span class="nokta" aria-hidden="true"></span><b>0</b> trackers on this page, <b>0</b> cookies
+      </p>
+    </div>
+    <div class="sahne" aria-hidden="true">
+      <figure class="s1"><img src="assets/work/opcon.webp" width="1600" height="1000" alt=""></figure>
+      <figure class="s2"><img src="assets/work/tern.webp" width="1600" height="1031" alt="" fetchpriority="high"></figure>
+      <figure class="s3"><img src="assets/work/bochazip.webp" width="1600" height="1000" alt=""></figure>
+    </div>
   </section>
 
   <section id="work" class="bolum" aria-labelledby="work-baslik">
     <header class="bolum-bas">
-      <h2 id="work-baslik">Work</h2>
+      <div>
+        <p class="etiket">Applications</p>
+        <h2 id="work-baslik">Work</h2>
+      </div>
       <p>Each one does a single job well, starts before you look away, and keeps what you make on your own device.</p>
     </header>
 
-    <article class="is" id="divit">
+    <article class="is" id="tern">
       <figure class="pencere">
-        <img src="assets/work/divit.webp" width="1600" height="900" alt="Divit: a manuscript open in the writing view, chapters listed in a side panel." decoding="async">
+        <img src="assets/work/tern.webp" width="1600" height="1031" alt="Tern: a new tab with a clock, a greeting and a search box over an illustrated sunset at sea." loading="lazy" decoding="async">
       </figure>
       <div class="is-metin">
-        <p class="is-tur"><span>01</span>Writing · Windows</p>
+        <p class="is-tur"><span>01</span>Browser · Windows</p>
+        <h3>Tern</h3>
+        <p>A light browser for Windows 11. It runs on the engine Windows already has, opens before you finish reaching for the mouse and blocks ads inside the engine. No account, no ad network.</p>
+        <dl class="kunye">
+          <div><dt>Platform</dt><dd>Windows 11</dd></div>
+          <div><dt>Personal use</dt><dd>Free</dd></div>
+          <div><dt>Organizations</dt><dd>12 USD per device, per year</dd></div>
+        </dl>
+        <div class="baglar">
+          <a class="dugme acik" href="pricing/">Organization licenses</a>
+        </div>
+      </div>
+    </article>
+
+    <article class="is ters" id="divit">
+      <figure class="pencere">
+        <img src="assets/work/divit.webp" width="1600" height="900" alt="Divit: a manuscript open in the writing view, chapters listed in a side panel." loading="lazy" decoding="async">
+      </figure>
+      <div class="is-metin">
+        <p class="is-tur"><span>02</span>Writing · Windows</p>
         <h3>Divit</h3>
         <p>A calm writing desk. It opens to the page you left, keeps chapters in order, counts words as you go and never needs a connection.</p>
         <dl class="kunye">
@@ -120,12 +200,12 @@
       </div>
     </article>
 
-    <article class="is ters" id="bochazip">
+    <article class="is" id="bochazip">
       <figure class="pencere">
         <img src="assets/work/bochazip.webp" width="1600" height="1000" alt="BochaZip: an archive open, its folders listed, with free space and the destination on the right." loading="lazy" decoding="async">
       </figure>
       <div class="is-metin">
-        <p class="is-tur"><span>02</span>Archives · Windows</p>
+        <p class="is-tur"><span>03</span>Archives · Windows</p>
         <h3>BochaZip</h3>
         <p>An archive tool that shrinks the archive as it extracts. Each file is written and checked, then its part of the archive is freed, so a 70&nbsp;GB archive opens with 100&nbsp;GB of free space instead of 140.</p>
         <dl class="kunye">
@@ -136,21 +216,6 @@
           <a class="dugme" href="https://apps.microsoft.com/detail/9nf94330sr72" rel="noopener">Get BochaZip</a>
           <a class="bag" href="https://yusufgunay-esq.github.io/bochazip-site/">About BochaZip</a>
         </div>
-      </div>
-    </article>
-
-    <article class="is" id="tern">
-      <figure class="pencere">
-        <img src="assets/work/tern.webp" width="1600" height="1031" alt="Tern: a new tab with a clock, a greeting and a search box over an illustrated sunset at sea." loading="lazy" decoding="async">
-      </figure>
-      <div class="is-metin">
-        <p class="is-tur"><span>03</span>Browser · Windows</p>
-        <h3>Tern</h3>
-        <p>A light browser for Windows 11. It runs on the engine Windows already has, opens before you finish reaching for the mouse and blocks ads inside the engine. No account, no ad network.</p>
-        <dl class="kunye">
-          <div><dt>Platform</dt><dd>Windows 11</dd></div>
-          <div><dt>Status</dt><dd>Coming soon</dd></div>
-        </dl>
       </div>
     </article>
 
@@ -184,7 +249,6 @@
           <a class="bag" href="https://yusufgunay-esq.github.io/wend-site/">About Wend</a>
         </div>
       </article>
-
       <article class="telefonlu" id="leucine">
         <figure class="telefon">
           <img src="assets/work/leucine.webp" width="356" height="794" alt="Leucine: today's protein total, 92 grams, with the day's meals listed below." loading="lazy" decoding="async">
@@ -198,89 +262,97 @@
       </article>
     </div>
 
-    <ul class="diger" aria-label="More applications">
-      <li>
-        <a href="https://yusufgunay-esq.github.io/kemankes-site/">
-          <span class="d-no">07</span>
-          <span class="d-ad">Kemankeş</span>
-          <span class="d-metin">A field archery scorebook. Round limits come from the IFAA and NFAS rulebooks, and the whole book works without an account.</span>
-          <span class="d-ok" aria-hidden="true">→</span>
-        </a>
-      </li>
-      <li>
-        <a href="https://yusufgunay-esq.github.io/kertik/">
-          <span class="d-no">08</span>
-          <span class="d-ad">Kertik</span>
-          <span class="d-metin">A focus timer and session counter. Your sessions stay on your device.</span>
-          <span class="d-ok" aria-hidden="true">→</span>
-        </a>
-      </li>
+    <ul class="liste" aria-label="More applications">
+      <li><a href="https://yusufgunay-esq.github.io/kemankes-site/">
+        <span class="l-no">07</span>
+        <span class="l-ad">Kemankeş</span>
+        <span class="l-metin">A field archery scorebook. Round limits come from the IFAA and NFAS rulebooks, and the whole book works without an account.</span>
+        <span class="l-ok" aria-hidden="true">→</span>
+      </a></li>
+      <li><a href="https://yusufgunay-esq.github.io/kertik/">
+        <span class="l-no">08</span>
+        <span class="l-ad">Kertik</span>
+        <span class="l-metin">A focus timer and session counter. Your sessions stay on your device.</span>
+        <span class="l-ok" aria-hidden="true">→</span>
+      </a></li>
     </ul>
   </section>
 
   <section id="games" class="oyunlar" aria-labelledby="games-baslik">
     <div class="ic">
       <header class="bolum-bas">
-        <h2 id="games-baslik">Games</h2>
-        <p>Two worlds in development: a golf tour across real landscapes, and a neighbourhood that keeps its own time.</p>
+        <div>
+          <p class="etiket">In development</p>
+          <h2 id="games-baslik">Games</h2>
+        </div>
+        <p>Two worlds we are building: a golf tour across real landscapes, and a neighbourhood that keeps its own time.</p>
       </header>
-      <div class="oyun-izgara">
-        <a class="oyun" href="folly-golf/">
-          <figure><img src="assets/work/folly.webp" width="800" height="450" alt="The Giresun course: tall pines, wildflowers and a red flag on the first green." loading="lazy" decoding="async"></figure>
-          <p class="is-tur">Windows · Android · Pre-alpha</p>
+
+      <a class="perde" href="folly-golf/">
+        <img src="assets/work/folly.webp" width="1600" height="783" alt="The Giresun course in Folly Golf: a green framed by timber rails, pines and wildflowers behind." loading="lazy" decoding="async">
+        <div class="perde-yazi">
+          <span class="rozet">Pre-alpha · Windows, Android</span>
           <h3>Folly Golf</h3>
-          <p>A physics golf game touring real places, opening in the tea gardens of Giresun. Eighteen holes grown from a seed, computer players and ghost runs for a full foursome.</p>
-          <span class="bag">Visit Folly Golf</span>
-        </a>
-        <a class="oyun" href="ahali/">
-          <figure><img src="ahali/img/kart-scene.webp" width="1000" height="563" alt="A dollhouse view of the neighbourhood: a pink house, a courtyard and a day card." loading="lazy" decoding="async"></figure>
-          <p class="is-tur">Windows · Early development</p>
+          <p>A physics golf game touring real places, opening on the green hills of Giresun. Eighteen holes grown from a seed, with computer players for a full foursome.</p>
+          <span class="bag">Follow Folly Golf</span>
+        </div>
+      </a>
+
+      <a class="perde" href="ahali/">
+        <img src="assets/work/ahali.webp" width="1600" height="700" alt="Ahali: a cottage with a tiled roof and climbing roses in a meadow at golden hour." loading="lazy" decoding="async">
+        <div class="perde-yazi">
+          <span class="rozet">Early development · Windows</span>
           <h3>Ahali</h3>
-          <p>A neighbourhood life game. Neighbours with small wishes, a day card that closes each evening, and a workshop that opens one kept wish at a time.</p>
-          <span class="bag">Visit Ahali</span>
-        </a>
-      </div>
+          <p>A neighbourhood life game. Neighbours with small wishes, houses you furnish room by room, and days that close with the evening light.</p>
+          <span class="bag">Follow Ahali</span>
+        </div>
+      </a>
     </div>
   </section>
 
   <section id="open-source" class="bolum" aria-labelledby="oss-baslik">
     <header class="bolum-bas">
-      <h2 id="oss-baslik">Open source</h2>
-      <p>Libraries and tools we use ourselves, published on GitHub for anyone to read and build on.</p>
+      <div>
+        <p class="etiket">Published on GitHub</p>
+        <h2 id="oss-baslik">Open source</h2>
+      </div>
+      <p>Libraries and tools we use ourselves, published for anyone to read and build on.</p>
     </header>
-    <ul class="defter">
+    <ul class="liste oss">
       <li><a href="https://github.com/yusufgunay-esq/stuntdouble" rel="noopener">
-        <span class="k-ad">stuntdouble</span>
-        <span class="k-tur">Game AI</span>
-        <span class="k-metin">Takes over combat in story-driven single-player games and hands control back after. GOAP and utility AI for TypeScript, C#, C++ and Lua.</span>
-        <span class="d-ok" aria-hidden="true">↗</span>
+        <span class="l-ad">stuntdouble</span>
+        <span class="l-tur">Game AI</span>
+        <span class="l-metin">Takes over combat in story-driven single-player games and hands control back after. GOAP and utility AI for TypeScript, C#, C++ and Lua.</span>
+        <span class="l-ok" aria-hidden="true">↗</span>
       </a></li>
       <li><a href="https://github.com/yusufgunay-esq/socius" rel="noopener">
-        <span class="k-ad">socius</span>
-        <span class="k-tur">Game AI</span>
-        <span class="k-metin">An offline social layer for game characters: friendships, rumours, daily schedules and trade.</span>
-        <span class="d-ok" aria-hidden="true">↗</span>
+        <span class="l-ad">socius</span>
+        <span class="l-tur">Game AI</span>
+        <span class="l-metin">An offline social layer for game characters: friendships, rumours, daily schedules and trade.</span>
+        <span class="l-ok" aria-hidden="true">↗</span>
       </a></li>
       <li><a href="https://github.com/yusufgunay-esq/EkranCeviri" rel="noopener">
-        <span class="k-ad">EkranCeviri</span>
-        <span class="k-tur">Windows utility</span>
-        <span class="k-metin">A free screen translator. Reads the text on screen and lays the translation over it in place, with no API key.</span>
-        <span class="d-ok" aria-hidden="true">↗</span>
+        <span class="l-ad">EkranCeviri</span>
+        <span class="l-tur">Windows utility</span>
+        <span class="l-metin">A free screen translator. Reads the text on screen and lays the translation over it in place, with no API key.</span>
+        <span class="l-ok" aria-hidden="true">↗</span>
       </a></li>
       <li><a href="https://github.com/yusufgunay-esq/boykot" rel="noopener">
-        <span class="k-ad">boykot</span>
-        <span class="k-tur">Reference</span>
-        <span class="k-metin">Which companies are boycotted, why, and who says so. Sourced records on a world map.</span>
-        <span class="d-ok" aria-hidden="true">↗</span>
+        <span class="l-ad">boykot</span>
+        <span class="l-tur">Reference</span>
+        <span class="l-metin">Which companies are boycotted, why, and who says so. Sourced records on a world map.</span>
+        <span class="l-ok" aria-hidden="true">↗</span>
       </a></li>
     </ul>
-    <p class="defter-alt"><a class="bag" href="https://github.com/yusufgunay-esq?tab=repositories" rel="noopener">All repositories on GitHub</a></p>
   </section>
 
-  <section id="studio" class="bolum studio" aria-labelledby="studio-baslik">
+  <section id="studio" class="bolum" aria-labelledby="studio-baslik">
     <header class="bolum-bas">
-      <h2 id="studio-baslik">How we build</h2>
-      <p>Four rules every product has to pass before it ships. Founded by Yusuf Günay.</p>
+      <div>
+        <p class="etiket">The studio</p>
+        <h2 id="studio-baslik">How we build</h2>
+      </div>
+      <p>Four rules every product has to pass before it ships. Günay Studio is run by Yusuf Günay in Türkiye.</p>
     </header>
     <ol class="ilkeler">
       <li><h3>Opens fast</h3><p>Waiting is a cost we pay for you. We measure start-up and memory, and cut until the numbers hold.</p></li>
@@ -293,15 +365,38 @@
 
 <footer class="alt">
   <div class="alt-ic">
-    <p class="alt-yazi"><img src="marka/g-isaret.svg" alt="" width="44" height="44">Günay Studio</p>
-    <nav aria-label="Contact">
-      <a href="https://www.linkedin.com/company/gunay-studio" rel="noopener">LinkedIn</a>
-      <a href="https://github.com/yusufgunay-esq" rel="noopener">GitHub</a>
+    <div>
+      <p class="alt-yazi"><img src="marka/g-isaret.svg" alt="" width="40" height="40">Günay Studio</p>
+      <p class="alt-ozet">Fast, private software for Windows and Android.</p>
+    </div>
+    <nav aria-labelledby="alt-urun">
+      <h2 id="alt-urun">Studio</h2>
+      <ul>
+        <li><a href="#work">Applications</a></li>
+        <li><a href="#games">Games</a></li>
+        <li><a href="pricing/">Pricing</a></li>
+      </ul>
+    </nav>
+    <nav aria-labelledby="alt-yasal">
+      <h2 id="alt-yasal">Legal</h2>
+      <ul>
+        <li><a href="terms/">Terms</a></li>
+        <li><a href="privacy/">Privacy</a></li>
+        <li><a href="refunds/">Refunds</a></li>
+      </ul>
+    </nav>
+    <nav aria-labelledby="alt-iletisim">
+      <h2 id="alt-iletisim">Contact</h2>
+      <ul>
+        <li><a href="mailto:yusufgunay@gmail.com">Email</a></li>
+        <li><a href="https://github.com/yusufgunay-esq" rel="noopener">GitHub</a></li>
+        <li><a href="https://www.linkedin.com/company/gunay-studio" rel="noopener">LinkedIn</a></li>
+      </ul>
     </nav>
   </div>
-  <p class="alt-not">© <span id="yil">2026</span> Günay Studio. This site sets no cookies and loads nothing from other companies.</p>
+  <p class="alt-not"><span>© <span id="yil">2026</span> Yusuf Günay. All rights reserved.</span><span>This site sets no cookies and loads nothing from other companies.</span></p>
 </footer>
 
-<script>document.getElementById('yil').textContent = new Date().getFullYear();</script>
+<script src="site.js" defer></script>
 </body>
 </html>
