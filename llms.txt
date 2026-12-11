@@ -18,6 +18,10 @@
 - [Folly Golf](https://yusufgunay-esq.github.io/folly-golf/) and its [development log](https://yusufgunay-esq.github.io/folly-golf/gunluk/): a physics golf game touring real landscapes (tea gardens of Giresun, the Bosphorus at night, Cappadocia). Seeded 18-hole courses, computer players and ghost runs, Windows and Android. Status: pre-alpha, in development, not yet released.
 - [Ahali](https://yusufgunay-esq.github.io/ahali-site/): a life simulation. Raise a family across generations, build and paint the home you imagine with one paint system for every surface, and watch a hand-painted town live on its own. Site images are target-look renders. Status: in development, no public build yet.
 
+## Developer tools
+
+- [Socius](https://yusufgunay-esq.github.io/socius/): a zero-API living society engine for MMO player bots: friend-first parties, human schedules, word-of-mouth rumours, an emergent market and guild politics. Free for non-commercial use; commercial license and install service available. Source-available.
+
 ## Policies
 
 - [Pricing](https://yusufgunay-esq.github.io/pricing/), [Terms of Service](https://yusufgunay-esq.github.io/terms/), [Refund Policy](https://yusufgunay-esq.github.io/refunds/), [Privacy Policy](https://yusufgunay-esq.github.io/privacy/). Payments are processed by Paddle.com as Merchant of Record.
