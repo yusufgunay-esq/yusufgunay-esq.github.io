@@ -10,6 +10,7 @@
 - [Wend](https://yusufgunay-esq.github.io/wend-site/): walking loops through quiet streets, offline maps, Android.
 - [Leucine](https://yusufgunay-esq.github.io/leucine-site/): a local-first protein tracker for Android.
 - [Kemankeş](https://yusufgunay-esq.github.io/kemankes-site/): a field archery scorebook (IFAA, NFAS).
+- [Kertik](https://yusufgunay-esq.github.io/kertik-site/): an honest focus timer for Android; long breaks are asked about, not counted as work.
 - [BochaZip](https://yusufgunay-esq.github.io/bochazip-site/): an archive tool for Windows 11 that shrinks the archive as it extracts, so a 70 GB zip opens on a disk with 100 GB free. Opens ZIP, 7z, RAR, CAB, ISO, TAR, GZ, XZ, BZ2, ZST and more; creates ZIP, 7z and TAR.GZ. Microsoft Store, 7-day full trial, one-time purchase, no subscription. Offline, no telemetry, no ads. The product page is in Turkish and English.
 
 ## Games
