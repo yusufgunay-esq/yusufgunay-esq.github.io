@@ -3,8 +3,8 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>Folly Golf: a physics golf tour of real places</title>
-<meta name="description" content="Folly Golf is a physics golf game touring real places. Eleven worlds, courses grown from a seed, and a tour that opens in Giresun. In development for Windows and Android.">
+<title>Folly Golf: a golf tour that starts in Giresun</title>
+<meta name="description" content="Folly Golf: a physics golf game touring real places. Giresun is built: seeded holes, bots, a porcelain interface. Windows and Android in development.">
 <link rel="canonical" href="https://yusufgunay-esq.github.io/folly-golf/">
 <link rel="alternate" hreflang="en" href="https://yusufgunay-esq.github.io/folly-golf/">
 <link rel="alternate" hreflang="tr" href="https://yusufgunay-esq.github.io/folly-golf/tr/">
@@ -12,8 +12,8 @@
 <meta property="og:type" content="website">
 <meta property="og:site_name" content="Günay Studio">
 <meta property="og:url" content="https://yusufgunay-esq.github.io/folly-golf/">
-<meta property="og:title" content="Folly Golf: a physics golf tour of real places">
-<meta property="og:description" content="Eleven worlds, one ball, and courses grown from a seed. In development at Günay Studio.">
+<meta property="og:title" content="Folly Golf: a golf tour that starts in Giresun">
+<meta property="og:description" content="One world built by hand: Giresun. Ten more planned. In development at Günay Studio.">
 <meta property="og:image" content="https://yusufgunay-esq.github.io/folly-golf/og.png">
 <meta property="og:image:width" content="1200">
 <meta property="og:image:height" content="630">
@@ -25,7 +25,7 @@
 <link rel="icon" href="/favicon.svg" type="image/svg+xml">
 <link rel="preload" href="/folly-golf/assets/fonts/fraunces-400-normal-latin.woff2" as="font" type="font/woff2" crossorigin>
 <link rel="preload" href="/folly-golf/assets/fonts/inter-var.woff2" as="font" type="font/woff2" crossorigin>
-<link rel="preload" as="image" href="/folly-golf/assets/img/hero-library-2000.webp" imagesrcset="/folly-golf/assets/img/hero-library-1200.webp 1200w, /folly-golf/assets/img/hero-library-2000.webp 2000w" imagesizes="100vw" fetchpriority="high">
+<link rel="preload" as="image" href="/folly-golf/assets/img/hero-giresun-2000.webp" imagesrcset="/folly-golf/assets/img/hero-giresun-1200.webp 1200w, /folly-golf/assets/img/hero-giresun-2000.webp 2000w" imagesizes="100vw" fetchpriority="high">
 <link rel="stylesheet" href="/folly-golf/folly.css">
 <script type="application/ld+json">
 {
@@ -36,11 +36,11 @@
       "@id": "https://yusufgunay-esq.github.io/folly-golf/#game",
       "name": "Folly Golf",
       "url": "https://yusufgunay-esq.github.io/folly-golf/",
-      "description": "A physics golf game touring real places. Eleven seeded worlds, honest scoring, and a tour that opens in Giresun.",
+      "description": "A physics golf game touring real places. The first world, Giresun, is built with seeded holes, bots and an honest scorecard.",
       "genre": ["Sports", "Golf", "Physics"],
       "gamePlatform": ["Windows", "Android"],
       "inLanguage": ["tr", "en"],
-      "image": "https://yusufgunay-esq.github.io/folly-golf/assets/img/hero-library-2000.webp",
+      "image": "https://yusufgunay-esq.github.io/folly-golf/assets/img/hero-giresun-2000.webp",
       "publisher": { "@type": "Organization", "name": "Günay Studio", "url": "https://yusufgunay-esq.github.io/" }
     },
     {
@@ -53,11 +53,12 @@
     {
       "@type": "FAQPage",
       "mainEntity": [
-        { "@type": "Question", "name": "Can I play Folly Golf now?", "acceptedAnswer": { "@type": "Answer", "text": "Not yet. There is no public build. The first playable release will be a closed test on Google Play, and the product page will announce it first." } },
+        { "@type": "Question", "name": "Can I play Folly Golf now?", "acceptedAnswer": { "@type": "Answer", "text": "Not yet. There is no public build. The first playable release will be a closed test on Google Play, and this page will say so before anything else does." } },
+        { "@type": "Question", "name": "How many worlds are there?", "acceptedAnswer": { "@type": "Answer", "text": "One is built: Giresun. Ten more are planned in the design document. Each is built when it plays as well as it looks, so the other ten are a plan, not a promise." } },
         { "@type": "Question", "name": "Which platforms will Folly Golf be on?", "acceptedAnswer": { "@type": "Answer", "text": "Windows and Android first. The phone build is the design constraint: if a hole is fun on a mid-range phone, it is finished." } },
         { "@type": "Question", "name": "Can I play with friends?", "acceptedAnswer": { "@type": "Answer", "text": "Online multiplayer is not built yet. Computer players fill the foursome, and ghost runs let you chase a round that was actually played." } },
         { "@type": "Question", "name": "How much will Folly Golf cost?", "acceptedAnswer": { "@type": "Answer", "text": "The price is not set. It will be announced with the public demo. The game will not sell advantage." } },
-        { "@type": "Question", "name": "Which languages?", "acceptedAnswer": { "@type": "Answer", "text": "Turkish and English are planned. The build on this page is Turkish first." } }
+        { "@type": "Question", "name": "Which languages?", "acceptedAnswer": { "@type": "Answer", "text": "Turkish and English are planned. The build in the workshop is Turkish first." } }
       ]
     }
   ]
@@ -74,6 +75,7 @@
   </a>
   <div class="bar-sag">
     <nav aria-label="Main">
+      <a href="#giresun">Giresun</a>
       <a href="#tur">The tour</a>
       <a href="#nasil">How it plays</a>
       <a href="/folly-golf/gunluk/">Dev log</a>
@@ -85,147 +87,125 @@
 <main id="ana">
 
   <section class="kahraman" aria-labelledby="baslik">
-    <img class="kahraman-gorsel" src="/folly-golf/assets/img/hero-library-2000.webp" srcset="/folly-golf/assets/img/hero-library-1200.webp 1200w, /folly-golf/assets/img/hero-library-2000.webp 2000w" sizes="100vw" width="2000" height="1125" alt="" fetchpriority="high" decoding="async">
+    <img class="kahraman-gorsel" src="/folly-golf/assets/img/hero-giresun-2000.webp" srcset="/folly-golf/assets/img/hero-giresun-1200.webp 1200w, /folly-golf/assets/img/hero-giresun-2000.webp 2000w" sizes="100vw" width="2000" height="1125" alt="" fetchpriority="high" decoding="async">
     <div class="kahraman-ic">
-      <p class="ust-yazi">In development · Windows and Android</p>
-      <h1 id="baslik">Folly&nbsp;Golf</h1>
-      <p class="giris">A golf tour of real places. Eleven worlds, one ball, and every course grown from a single seed.</p>
-      <div class="eylem">
-        <a class="dugme" href="#tur">
-          See the eleven worlds
-          <span class="ok" aria-hidden="true"><svg viewBox="0 0 10 10"><path d="M1 0.6 9.2 5 1 9.4Z" fill="currentColor"/></svg></span>
-        </a>
-        <a class="bag" href="/folly-golf/gunluk/">Development log</a>
+      <div class="kart">
+        <p class="ust-yazi">In development · Windows and Android</p>
+        <h1 id="baslik">Folly&nbsp;Golf</h1>
+        <p class="giris">A golf tour of real places. The first world is Giresun: tea gardens, timber bridges and hazelnut hills above the Black Sea. The other ten are planned, not promised.</p>
+        <div class="eylem">
+          <a class="dugme" href="#giresun">
+            See Giresun
+            <span class="ok" aria-hidden="true"><svg viewBox="0 0 10 10"><path d="M1 0.6 9.2 5 1 9.4Z" fill="currentColor"/></svg></span>
+          </a>
+          <a class="bag" href="/folly-golf/gunluk/">Development log</a>
+        </div>
+        <p class="dipnot">No release date yet. No account, no download.</p>
+        <p class="kart-meta"><span><b>Giresun</b> the first world</span><span><b>18</b> seeded holes</span><span><b>Par 68</b></span></p>
       </div>
-      <p class="dipnot">Windows and Android in development. No account, no download.</p>
     </div>
-    <p class="kaydir" aria-hidden="true">The tour</p>
   </section>
 
-  <section class="bolum" aria-labelledby="fikir">
+  <section class="bolum" id="giresun" aria-labelledby="giresun-baslik">
     <div class="beyan">
       <div>
-        <p class="ust-yazi">The idea</p>
-        <h2 id="fikir">A course should feel like a <em>place</em>, not a level.</h2>
+        <p class="ust-yazi">The first world</p>
+        <h2 id="giresun-baslik">One world, built by <em>hand</em>.</h2>
       </div>
       <div class="metin">
-        <p>Every world in Folly Golf begins as a real landscape. We draw it as a course first: the green, the line to it, and the trouble in between. The place then fills in around the golf, not the other way round.</p>
-        <p>Courses grow from a seed. The same seed gives the same fairways every time, so a record means something and a bad round can be studied. Change the seed and the course is new, but never random in the way that cheats you.</p>
+        <p>Giresun is the only world in the build right now. It is a vertical slice: eighteen holes grown from a single seed, a ball with real banks and roll-in, computer players, and an interface of cream porcelain and burgundy.</p>
+        <p>We would rather show one place finished than eleven placeholders. The rest of the tour is written down and drawn, but it is not in the build yet.</p>
       </div>
     </div>
-    <figure class="figur">
-      <div class="figur-gorsel">
-        <img src="/folly-golf/assets/img/action-giresun-1600.webp" width="1600" height="900" alt="A raised green in a bowl of timber rails and pines, with the windmill and wildflowers of the Giresun course around it." loading="lazy" decoding="async">
-      </div>
-      <figcaption><b>Giresun, the first approach.</b><span>A bowl green behind timber, with the windmill standing over the fairway.</span></figcaption>
-    </figure>
+
+    <div class="kareler">
+      <figure class="kare">
+        <div class="kare-gorsel"><img src="/folly-golf/assets/img/giresun-green-1600.webp" width="1600" height="900" alt="A raised green behind a stone kerb, with a red flag, pines and wildflowers around it." loading="lazy" decoding="async"></div>
+        <figcaption><b>Hole 1</b><span>A raised green behind stone, read from the tee.</span></figcaption>
+      </figure>
+      <figure class="kare">
+        <div class="kare-gorsel"><img src="/folly-golf/assets/img/giresun-bridge-1600.webp" width="1600" height="900" alt="A timber bridge crossing the gap to a green, with stone walls and pines on both sides." loading="lazy" decoding="async"></div>
+        <figcaption><b>Hole 5</b><span>A timber bridge over the gap. The line is the shot.</span></figcaption>
+      </figure>
+      <figure class="kare">
+        <div class="kare-gorsel"><img src="/folly-golf/assets/img/giresun-water-1600.webp" width="1600" height="900" alt="A green ringed by water, the flag in the middle of the crossing." loading="lazy" decoding="async"></div>
+        <figcaption><b>Hole 18</b><span>Water where the green should be.</span></figcaption>
+      </figure>
+    </div>
   </section>
 
   <section class="bolum" id="tur" aria-labelledby="tur-baslik">
     <div class="bolum-bas">
       <div>
         <p class="ust-yazi">The tour</p>
-        <h2 id="tur-baslik">Eleven worlds. Eleven greens.</h2>
+        <h2 id="tur-baslik">Ten more places, when they earn it.</h2>
       </div>
-      <p>Each plate below is a frame from the current build, drawn from above with the interface turned off. Not concept art.</p>
+      <p>The design document names eleven worlds. One is built. A place is built when it plays as well as it looks, so this list is a plan, not a promise.</p>
     </div>
 
-    <div class="izgara">
-      <article class="dunya">
-        <div class="dunya-gorsel"><img src="/folly-golf/assets/img/worlds/giresun.webp" width="900" height="506" alt="Top-down plan of the Giresun course: a heart-shaped fairway leading to a ring green among pines." loading="lazy" decoding="async"></div>
-        <div class="dunya-ust"><span class="dunya-no">01</span><span class="rozet canli">Opening leg</span></div>
-        <h3>Giresun</h3>
-        <p>Tea gardens and hazelnut hills above the Black Sea. The tour starts here.</p>
-      </article>
-
-      <article class="dunya">
-        <div class="dunya-gorsel"><img src="/folly-golf/assets/img/worlds/bogaz.webp" width="900" height="506" alt="Top-down plan of the Bosphorus course: a green on a narrow strip between dark water and stone." loading="lazy" decoding="async"></div>
-        <div class="dunya-ust"><span class="dunya-no">02</span><span class="rozet">In development</span></div>
-        <h3>The Bosphorus</h3>
-        <p>A night crossing. Ferries, lit water, and a green that sits close to it.</p>
-      </article>
-
-      <article class="dunya">
-        <div class="dunya-gorsel"><img src="/folly-golf/assets/img/worlds/kapadokya.webp" width="900" height="506" alt="Top-down plan of the Cappadocia course: a green cut between pale stone walls and fairy chimneys." loading="lazy" decoding="async"></div>
-        <div class="dunya-ust"><span class="dunya-no">03</span><span class="rozet">In development</span></div>
-        <h3>Cappadocia</h3>
-        <p>Balloons over stone. The fairway is carved, not laid down.</p>
-      </article>
-
-      <article class="dunya">
-        <div class="dunya-gorsel"><img src="/folly-golf/assets/img/worlds/ege-koyu.webp" width="900" height="506" alt="Top-down plan of the Aegean course: a green beside a pale beach and shallow blue water." loading="lazy" decoding="async"></div>
-        <div class="dunya-ust"><span class="dunya-no">04</span><span class="rozet">In development</span></div>
-        <h3>The Aegean</h3>
-        <p>A cove in the afternoon sun. Water is a real hazard, not a painted edge.</p>
-      </article>
-
-      <article class="dunya">
-        <div class="dunya-gorsel"><img src="/folly-golf/assets/img/worlds/antik-kent.webp" width="900" height="506" alt="Top-down plan of the Antiquity course: a green among broken columns and old stone foundations." loading="lazy" decoding="async"></div>
-        <div class="dunya-ust"><span class="dunya-no">05</span><span class="rozet">In development</span></div>
-        <h3>Antiquity</h3>
-        <p>Ruins and old springs. Columns give the ball something to argue with.</p>
-      </article>
-
-      <article class="dunya">
-        <div class="dunya-gorsel"><img src="/folly-golf/assets/img/worlds/kutuphane.webp" width="900" height="506" alt="Top-down plan of the Library course: a green among book stacks and reading lamps at night." loading="lazy" decoding="async"></div>
-        <div class="dunya-ust"><span class="dunya-no">06</span><span class="rozet">In development</span></div>
-        <h3>The Library</h3>
-        <p>A library at night. Books are terrain, and the lamps are the only sun.</p>
-      </article>
-
-      <article class="dunya">
-        <div class="dunya-gorsel"><img src="/folly-golf/assets/img/worlds/palandoken.webp" width="900" height="506" alt="Top-down plan of the Palandöken course: a green in snow, ringed by dark pines." loading="lazy" decoding="async"></div>
-        <div class="dunya-ust"><span class="dunya-no">07</span><span class="rozet">In development</span></div>
-        <h3>Palandöken</h3>
-        <p>Snowbound heights. The ball runs long, and stopping it is the hole.</p>
-      </article>
-
-      <article class="dunya">
-        <div class="dunya-gorsel"><img src="/folly-golf/assets/img/worlds/salon.webp" width="900" height="506" alt="Top-down plan of the Salon course: a green inside a still room with chairs and a long table." loading="lazy" decoding="async"></div>
-        <div class="dunya-ust"><span class="dunya-no">08</span><span class="rozet">In development</span></div>
-        <h3>The Salon</h3>
-        <p>An indoor green, kept for company. Quiet, close, and easy to misread.</p>
-      </article>
-
-      <article class="dunya">
-        <div class="dunya-gorsel"><img src="/folly-golf/assets/img/worlds/dev-sofra.webp" width="900" height="506" alt="Top-down plan of the Long Table course: a serpentine green laid across a table between books." loading="lazy" decoding="async"></div>
-        <div class="dunya-ust"><span class="dunya-no">09</span><span class="rozet">In development</span></div>
-        <h3>The Long Table</h3>
-        <p>A feast that became a course. The tablecloth is the fairway.</p>
-      </article>
-
-      <article class="dunya">
-        <div class="dunya-gorsel"><img src="/folly-golf/assets/img/worlds/saat-atolyesi.webp" width="900" height="506" alt="Top-down plan of the Clockworks course: a green among gears, benches and clock parts." loading="lazy" decoding="async"></div>
-        <div class="dunya-ust"><span class="dunya-no">10</span><span class="rozet">In development</span></div>
-        <h3>Clockworks</h3>
-        <p>A workshop of time. Gears turn on their own clock, not yours.</p>
-      </article>
-
-      <article class="dunya">
-        <div class="dunya-gorsel"><img src="/folly-golf/assets/img/worlds/endulus.webp" width="900" height="506" alt="Top-down plan of the Andalusian course: a green inside a tiled courtyard with arches." loading="lazy" decoding="async"></div>
-        <div class="dunya-ust"><span class="dunya-no">11</span><span class="rozet">In development</span></div>
-        <h3>Andalusia</h3>
-        <p>Courtyards of the south. Shade on one side, sun on the other.</p>
-      </article>
-    </div>
-  </section>
-
-  <section class="oyna-bandi" id="build" aria-labelledby="build-baslik">
-    <div class="oyna-ic">
-      <div>
-        <p class="ust-yazi">The build today</p>
-        <h2 id="build-baslik">Real, and not finished.</h2>
-        <p class="metin">Every frame on this page comes from the game itself, not from a mood board. Eleven worlds are built, the ball and the scoring are in, and the art is still being finished. The development log records each step, including the ones that did not work.</p>
-        <div class="eylem">
-          <a class="dugme" href="/folly-golf/gunluk/">Read the development log</a>
-          <a class="bag" href="#nasil">How it plays</a>
-        </div>
-      </div>
-      <figure class="ekran-figur">
-        <div class="ekran"><img src="/folly-golf/assets/img/playband-snow-1600.webp" width="1600" height="900" alt="The Palandoken course in play: a snowbound fairway between timber rails and pines, with the ball on its line to the flag." loading="lazy" decoding="async"></div>
-        <figcaption>Palandöken, in play. A frame from the current build, interface turned off.</figcaption>
-      </figure>
-    </div>
+    <ol class="roster">
+      <li>
+        <span class="roster-no">02</span>
+        <span class="roster-ad"><b>Endülüs Avlusu</b><span>Andalusian Court</span></span>
+        <span class="roster-metin">Marble balustrades, tiled water channels, and a courtyard that mirrors itself.</span>
+        <span class="roster-durum">Planned</span>
+      </li>
+      <li>
+        <span class="roster-no">03</span>
+        <span class="roster-ad"><b>Ege Koyu</b><span>Aegean Cove</span></span>
+        <span class="roster-metin">Turquoise water, stones that skip, and island hops.</span>
+        <span class="roster-durum">Planned</span>
+      </li>
+      <li>
+        <span class="roster-no">04</span>
+        <span class="roster-ad"><b>Kapadokya</b><span>Cappadocia Dawn</span></span>
+        <span class="roster-metin">Carved tuff, a wind tunnel, and a cliff to descend.</span>
+        <span class="roster-durum">Planned</span>
+      </li>
+      <li>
+        <span class="roster-no">05</span>
+        <span class="roster-ad"><b>Büyük Sofra</b><span>Grand Table</span></span>
+        <span class="roster-metin">Vintage porcelain, a spinning plate, and a spoon catapult.</span>
+        <span class="roster-durum">Planned</span>
+      </li>
+      <li>
+        <span class="roster-no">06</span>
+        <span class="roster-ad"><b>Palandöken</b><span>Alpine Ridge</span></span>
+        <span class="roster-metin">Ice with no brakes, a long ski jump, and 45-degree slabs.</span>
+        <span class="roster-durum">Planned</span>
+      </li>
+      <li>
+        <span class="roster-no">07</span>
+        <span class="roster-ad"><b>Boğaz Gecesi</b><span>Bosphorus Night</span></span>
+        <span class="roster-metin">A ferry that carries the ball, a current, and lanterns that swing.</span>
+        <span class="roster-durum">Planned</span>
+      </li>
+      <li>
+        <span class="roster-no">08</span>
+        <span class="roster-ad"><b>Antik Agora</b><span>Sunken Agora</span></span>
+        <span class="roster-metin">Broken columns, a goalkeeper, and a stone press.</span>
+        <span class="roster-durum">Planned</span>
+      </li>
+      <li>
+        <span class="roster-no">09</span>
+        <span class="roster-ad"><b>Botanik Sera</b><span>Glass Conservatory</span></span>
+        <span class="roster-metin">A glass dome, breakable panes, and steam.</span>
+        <span class="roster-durum">Planned</span>
+      </li>
+      <li>
+        <span class="roster-no">10</span>
+        <span class="roster-ad"><b>Eski Kütüphane</b><span>Grand Library</span></span>
+        <span class="roster-metin">Book stacks, a post-tube teleporter, and a ghost wall.</span>
+        <span class="roster-durum">Planned</span>
+      </li>
+      <li>
+        <span class="roster-no">11</span>
+        <span class="roster-ad"><b>Saat Atölyesi</b><span>Clockwork Atelier</span></span>
+        <span class="roster-metin">Turning gears, glass domes, and pistons.</span>
+        <span class="roster-durum">Planned</span>
+      </li>
+    </ol>
+    <p class="roster-not">Names, places and signature mechanics come from the design document. There are no screenshots of these worlds because they do not exist yet.</p>
   </section>
 
   <section class="bolum" id="nasil" aria-labelledby="nasil-baslik">
@@ -238,10 +218,10 @@
     </div>
     <div class="nasil">
       <figure class="nasil-figur">
-        <div class="figur-gorsel">
-          <img src="/folly-golf/assets/img/read-lines-1400.webp" width="1400" height="788" alt="The Long Table course from above: a serpentine green laid across a tablecloth between open books." loading="lazy" decoding="async">
+        <div class="kare-gorsel">
+          <img src="/folly-golf/assets/img/giresun-approach-1600.webp" width="1600" height="900" alt="The timber bridge and green of hole 5, seen from the side with the flag beyond." loading="lazy" decoding="async">
         </div>
-        <figcaption><b>Read, then hit.</b><span>The line is short on purpose. The course does the rest.</span></figcaption>
+        <figcaption><b>Hole 5.</b><span>The bridge decides the line before the ball does.</span></figcaption>
       </figure>
       <div class="nasil-liste">
         <article class="oyun">
@@ -273,13 +253,14 @@
     <div class="telefon-ic">
       <div>
         <p class="ust-yazi">On the phone</p>
-        <h2 id="tel-baslik">Made to be held.</h2>
-        <p>The phone build is the design constraint. If a hole reads and plays well on a mid-range phone, it is finished. The Windows build follows the same rules at a larger size, with the same camera and the same physics.</p>
+        <h2 id="tel-baslik">The interface is part of the place.</h2>
+        <p>Cream card, burgundy action, no clutter: the same rules on a phone and on Windows. The phone build is the design constraint. If a hole reads and plays on a mid-range phone, it is finished.</p>
       </div>
       <div class="telefonlar">
-        <figure class="tel"><img src="/folly-golf/assets/img/phone-title-780.webp" width="780" height="1688" alt="The phone title screen: the Library course behind the Folly Golf name and a burgundy play button." loading="lazy" decoding="async"></figure>
-        <figure class="tel"><img src="/folly-golf/assets/img/phone-aim-780.webp" width="780" height="1688" alt="A phone hole in play: the green ahead, the line drawn, and the shot count at the top." loading="lazy" decoding="async"></figure>
+        <figure class="tel"><img src="/folly-golf/assets/img/ui-opening-780.webp" width="780" height="1733" alt="The phone opening card: the Giresun course behind a cream card with the Folly Golf name and a burgundy play button." loading="lazy" decoding="async"></figure>
+        <figure class="tel"><img src="/folly-golf/assets/img/ui-hole-780.webp" width="780" height="1733" alt="A hole in play on the phone: the course, the aiming line, and the score at the top." loading="lazy" decoding="async"></figure>
       </div>
+      <p class="tel-not">The build in the workshop is Turkish first; English follows with the closed test.</p>
     </div>
   </section>
 
@@ -296,10 +277,10 @@
         <p class="ust-yazi">Now</p>
         <h3>In the workshop</h3>
         <ul>
-          <li>Eleven worlds built in the workshop</li>
-          <li>Courses grown from a seed, with honest scoring</li>
-          <li>Bots, ghost runs and the foursome</li>
-          <li>The Windows and Android builds in development</li>
+          <li>Giresun, eighteen seeded holes</li>
+          <li>Ball physics, banks and roll-in</li>
+          <li>Computer players and ghost runs</li>
+          <li>Windows and Android side by side</li>
         </ul>
       </div>
       <div class="yol-sutun">
@@ -308,7 +289,7 @@
         <ul>
           <li>A closed test on Google Play</li>
           <li>The Windows build at course quality</li>
-          <li>Sound identity and the scorecard</li>
+          <li>Sound identity and scorecard polish</li>
           <li>English in the interface</li>
         </ul>
       </div>
@@ -316,9 +297,9 @@
         <p class="ust-yazi">Later</p>
         <h3>After the gate</h3>
         <ul>
-          <li>A public demo, announced here first</li>
-          <li>More of the tour, place by place</li>
-          <li>Price and languages set with the demo</li>
+          <li>The second world, built to the same bar</li>
+          <li>The rest of the tour, one at a time</li>
+          <li>A public demo, price and languages</li>
         </ul>
       </div>
     </div>
@@ -338,6 +319,10 @@
         <p>Not yet. There is no public build. The first playable release will be a closed test on Google Play, and this page will say so before anything else does.</p>
       </details>
       <details>
+        <summary>How many worlds are there?</summary>
+        <p>One is built: Giresun. Ten more are planned in the design document. Each is built when it plays as well as it looks, so the other ten are a plan, not a promise.</p>
+      </details>
+      <details>
         <summary>Which platforms?</summary>
         <p>Windows and Android first. The phone build is the design constraint: if a hole is fun on a mid-range phone, it is finished.</p>
       </details>
@@ -351,11 +336,7 @@
       </details>
       <details>
         <summary>Which languages?</summary>
-        <p>Turkish and English are planned. The build on this page is Turkish first. This page is in English; <a href="/folly-golf/tr/" style="color:var(--murekkep)">Türkçe sürüm burada</a>.</p>
-      </details>
-      <details>
-        <summary>Is this the final look?</summary>
-        <p>No. Worlds are rebuilt as they reach course quality, and the frames on this page are replaced as the build changes. What you see is the build, not a mood board.</p>
+        <p>Turkish and English are planned. The build in the workshop is Turkish first. This page is in English; <a href="/folly-golf/tr/" style="color:var(--murekkep)">Türkçe sürüm burada</a>.</p>
       </details>
     </div>
   </section>
@@ -405,7 +386,6 @@
   </div>
   <p class="alt-not"><span>© <span id="yil">2026</span> Günay Studio. All rights reserved.</span><span>This page sets no cookies and loads nothing from other companies.</span></p>
 </footer>
-
 
 <script src="/folly-golf/folly.js" defer></script>
 </body>
