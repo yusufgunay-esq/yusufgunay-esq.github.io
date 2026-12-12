@@ -15,7 +15,7 @@
 
 ## Games
 
-- [Folly Golf](https://yusufgunay-esq.github.io/folly-golf/) and its [development log](https://yusufgunay-esq.github.io/folly-golf/gunluk/): a physics golf game touring real landscapes (tea gardens of Giresun, the Bosphorus at night, Cappadocia). Seeded 18-hole courses, computer players and ghost runs, Windows and Android. Status: pre-alpha, in development, not yet released.
+- [Folly Golf](https://yusufgunay-esq.github.io/folly-golf/) ([Türkçe](https://yusufgunay-esq.github.io/folly-golf/tr/)) and its [development log](https://yusufgunay-esq.github.io/folly-golf/gunluk/): a physics golf game touring real places. Eleven worlds (tea gardens of Giresun, the Bosphorus at night, Cappadocia, a library at night), courses grown from a seed, computer players and ghost runs, Windows and Android. Status: pre-alpha, in development, not yet released.
 - [Ahali](https://yusufgunay-esq.github.io/ahali-site/): a life simulation. Raise a family across generations, build and paint the home you imagine with one paint system for every surface, and watch a hand-painted town live on its own. Site images are target-look renders. Status: in development, no public build yet.
 
 ## Developer tools
