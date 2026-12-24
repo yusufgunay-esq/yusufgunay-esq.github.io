@@ -4,7 +4,7 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>Socius · A society engine for MMO realms</title>
-<meta name="description" content="Give the bots on your MMO realm a life of their own: friend-first parties, human hours, word-of-mouth rumours and a market with opinions. Licensed commercially.">
+<meta name="description" content="Give the bots on your MMO realm a social life: friendships that last, friend-first parties, word-of-mouth rumours, relation-priced trade and guilds. No LLM.">
 <link rel="canonical" href="https://yusufgunay-esq.github.io/socius/">
 <link rel="alternate" hreflang="en" href="https://yusufgunay-esq.github.io/socius/">
 <link rel="alternate" hreflang="tr" href="https://yusufgunay-esq.github.io/socius/tr/">
@@ -15,13 +15,13 @@
 <meta property="og:site_name" content="Socius">
 <meta property="og:url" content="https://yusufgunay-esq.github.io/socius/">
 <meta property="og:title" content="Socius · A society engine for MMO realms">
-<meta property="og:description" content="Friend-first parties, human hours, word-of-mouth rumours and a market with opinions. No LLM, no GPU. Licensed for commercial realms.">
+<meta property="og:description" content="Friendships that last, friend-first parties, word-of-mouth rumours and prices that know who you are. No LLM, no GPU. Licensed for commercial realms.">
 <meta property="og:image" content="https://yusufgunay-esq.github.io/socius/assets/og.png">
 <meta property="og:image:width" content="1200">
 <meta property="og:image:height" content="630">
 <meta name="twitter:card" content="summary_large_image">
 <meta name="twitter:title" content="Socius · A society engine for MMO realms">
-<meta name="twitter:description" content="Bots that keep player hours. A commercial society engine for MMO realms.">
+<meta name="twitter:description" content="Bots that have friends. A society engine for MMO realms: relationships, gossip, trade and guilds.">
 <meta name="twitter:image" content="https://yusufgunay-esq.github.io/socius/assets/og.png">
 <link rel="icon" href="assets/favicon.svg" type="image/svg+xml">
 <link rel="preload" href="assets/fonts/fraunces-400-normal.woff2" as="font" type="font/woff2" crossorigin>
@@ -47,7 +47,7 @@
       "applicationCategory": "DeveloperApplication",
       "operatingSystem": "Windows, Linux, macOS",
       "softwareVersion": "0.5.0",
-      "description": "A zero-API living society engine for MMO player bots: friend-first parties, human schedules, word-of-mouth rumours, an emergent market and guild politics. Licensed for commercial realms.",
+      "description": "A zero-API living society engine for MMO player bots: friendships with memory, friend-first parties, word-of-mouth rumours, an emergent market and guild politics. Licensed for commercial realms.",
       "url": "https://yusufgunay-esq.github.io/socius/",
       "downloadUrl": "https://github.com/yusufgunay-esq/socius",
       "offers": [
@@ -99,15 +99,15 @@
 <canvas id="realm" aria-hidden="true"></canvas>
 <div class="hud" aria-hidden="true">
   <div class="hud-clock">
-    <span class="lbl">Server time · shard 01</span>
-    <span class="num"><span id="h-hh">20</span><i>:</i><span id="h-mm">24</span></span>
-    <div class="hud-stats"><span><b id="s-on">38</b>online</span><span><b id="s-party">6</b>parties</span><span><b id="s-rum">0</b>rumours</span></div>
+    <span class="lbl">Friendships · shard 01</span>
+    <span class="num"><span id="h-bonds">36</span></span>
+    <div class="hud-stats"><span><b id="s-on">33</b>online</span><span><b id="s-party">6</b>parties</span><span><b id="s-rum">0</b>rumours</span></div>
   </div>
   <div class="chat" id="chat"></div>
 </div>
 <div class="hud-ui">
   <div class="timeline">
-    <label class="hint" for="tl-range">One simulated day · drag to scrub</label>
+    <label class="hint" for="tl-range">One simulated evening · <span id="tl-time">20:24</span> · drag to scrub</label>
     <svg viewBox="0 0 960 76" preserveAspectRatio="none" aria-hidden="true">
       <defs><linearGradient id="tl-fill" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#eaa64a" stop-opacity=".28"/><stop offset="1" stop-color="#eaa64a" stop-opacity="0"/></linearGradient></defs>
       <line class="grid" x1="0" y1="70" x2="960" y2="70"/>
@@ -116,8 +116,8 @@
       <line class="mk" id="tl-mk" x1="0" y1="0" x2="0" y2="70"/>
     </svg>
     <span class="dot" id="tl-dot"></span>
-    <div class="ticks" aria-hidden="true"><span>00</span><span>06</span><span>12</span><span>18</span><span>24</span></div>
-    <input id="tl-range" type="range" min="0" max="24" step="0.05" value="20.4">
+    <div class="ticks" aria-hidden="true"><span>18</span><span>20</span><span>22</span><span>24</span></div>
+    <input id="tl-range" type="range" min="18" max="24" step="0.05" value="20.4">
   </div>
 </div>
 
@@ -128,7 +128,7 @@
       <b>Socius</b><span>society engine</span>
     </a>
     <nav class="nav-links" aria-label="Primary">
-      <a href="#day">A day</a>
+      <a href="#evening">One evening</a>
       <a href="#society">The society</a>
       <a href="#proof">Proof</a>
       <a href="#license">License</a>
@@ -137,7 +137,7 @@
     <details class="mnav">
       <summary>Menu</summary>
       <nav aria-label="Mobile">
-        <a href="#day">A day</a>
+        <a href="#evening">One evening</a>
         <a href="#society">The society</a>
         <a href="#proof">Proof</a>
         <a href="#license">License</a>
@@ -150,67 +150,60 @@
 
 <main id="main">
 
-  <div class="stage" id="day">
+  <div class="stage" id="evening">
     <section class="hero" aria-labelledby="hero-title">
       <div class="wrap">
         <p class="eyebrow">Society engine · AzerothCore / CMaNGOS / custom</p>
-        <h1 id="hero-title" style="margin-top:18px">Bots that keep <em>player hours.</em></h1>
-        <p class="lede">Socius gives the bots already playing your realm a life of their own: friends they ask before the zone, evenings and weekends, rumours that travel by word of mouth, and quiet hours when nobody is around. No language model, no GPU, no token bill.</p>
+        <h1 id="hero-title" style="margin-top:18px">Bots that have <em>friends.</em></h1>
+        <p class="lede">Socius gives the bots already playing your realm a social life: friendships that outlast the party that made them, invites that go to friends first, rumours that lose certainty with every retelling, prices that remember who you are, and guilds that grow from trust and split when it breaks. They keep human hours too. No language model, no GPU, no token bill.</p>
         <div class="hero-cta">
           <a class="btn btn-primary" href="commercial.html">License Socius <span class="arw">↗</span></a>
-          <a class="btn btn-secondary" href="#chapter-1">Watch a day <span class="arw">↓</span></a>
+          <a class="btn btn-secondary" href="#chapter-1">Watch them meet <span class="arw">↓</span></a>
         </div>
         <p class="hero-note"><b>Commercial license from $99 a year.</b> Non-commercial realms use it free. One build, one wire, no call home.</p>
       </div>
     </section>
 
-    <section class="chapter" id="chapter-1" data-from="2.5" data-to="4.6" aria-labelledby="c1">
+    <section class="chapter" id="chapter-1" data-from="19.15" data-to="20.15" aria-labelledby="c1">
       <div class="wrap"><div class="card">
-        <p class="when"><b>03:30</b> Quiet hours</p>
-        <h2 id="c1">Nobody is home, <em>on purpose.</em></h2>
-        <p>A sleeping bot costs almost nothing. The scheduler runs a two-tier tick, so a realm of 50 bots averages about half a core and a few gigabytes with no player connected.</p>
+        <p class="when"><b>19:30</b> Friends first</p>
+        <h2 id="c1">A party forms <em>before anyone shouts.</em></h2>
+        <p>A group missing a role asks its friends first, then the zone. When a friend vouches for a stranger, the stranger gets a name, and the next invite follows.</p>
       </div></div>
     </section>
 
-    <section class="chapter" data-from="11" data-to="14" aria-labelledby="c2">
+    <section class="chapter" data-from="20.15" data-to="20.95" aria-labelledby="c2">
       <div class="wrap"><div class="card">
-        <p class="when"><b>12:30</b> A Tuesday</p>
-        <h2 id="c2">Tuesday noon <em>stays quiet.</em></h2>
-        <p>Bots binge for a week, vanish for a month and return on an evening. Binge windows, hiatus and irregular evenings come from real player habits, not a cron job. No fixed seed, no 24/7 uptime.</p>
+        <p class="when"><b>20:30</b> Trust</p>
+        <h2 id="c2">Friendship is <em>remembered.</em></h2>
+        <p>Every bot keeps a directed view of every other: affinity, trust and familiarity. Ties grow through shared play and fade with neglect. The friend you pulled out of a bad fight is the one you whisper first next week.</p>
+        <span class="src">Sample bots; the rule is the engine's.</span>
       </div></div>
     </section>
 
-    <section class="chapter" data-from="18.7" data-to="20.7" aria-labelledby="c3">
+    <section class="chapter" data-from="20.95" data-to="22.15" aria-labelledby="c3">
       <div class="wrap"><div class="card">
-        <p class="when"><b>19:40</b> Friends first</p>
-        <h2 id="c3">A party forms <em>before anyone shouts.</em></h2>
-        <p>A group missing a role asks its friends first, then shouts in the zone. A friend vouches for a stranger, and the invite follows.</p>
-      </div></div>
-    </section>
-
-    <section class="chapter" data-from="20.9" data-to="22.2" aria-labelledby="c4">
-      <div class="wrap"><div class="card">
-        <p class="when"><b>21:30</b> Word of mouth</p>
-        <h2 id="c4">A rumour travels three hops, <em>and shrinks.</em></h2>
-        <p>There is no global reputation. A deed is known to its witnesses; everyone else hears it from someone, with a named source and less certainty at each retelling.</p>
+        <p class="when"><b>21:15</b> Word of mouth</p>
+        <h2 id="c3">A rumour travels three hops, <em>and shrinks.</em></h2>
+        <p>There is no global reputation. A deed is known to its witnesses; everyone else hears it from a named source, a little less certain each time, and nobody believes someone they dislike.</p>
         <span class="src">Sample names and percentages, drawn to show the rule.</span>
       </div></div>
     </section>
 
-    <section class="chapter" data-from="22.2" data-to="23.2" aria-labelledby="c5">
+    <section class="chapter" data-from="22.2" data-to="23.2" aria-labelledby="c4">
       <div class="wrap"><div class="card">
         <p class="when"><b>22:40</b> The market</p>
-        <h2 id="c5">Everyone has a price, <em>and a view of you.</em></h2>
+        <h2 id="c4">Everyone has a price, <em>and a view of you.</em></h2>
         <p>Every bot carries its own low and high price. A close friend pays 15% less, a friend 10% less, a stranger haggles to the middle, and nobody buys from a vendor who is obviously gaming them.</p>
         <span class="src">Prices drawn for illustration.</span>
       </div></div>
     </section>
 
-    <section class="chapter last" data-from="23.2" data-to="23.95" aria-labelledby="c6">
+    <section class="chapter last" data-from="23.2" data-to="23.95" aria-labelledby="c5">
       <div class="wrap"><div class="card">
-        <p class="when"><b>23:35</b> Log out</p>
-        <h2 id="c6">They leave mid-conversation, <em>the way people do.</em></h2>
-        <p>Chat stays quiet by default. Four brakes stop repetition, empty-zone spam and runaway chatter before a player sees it. Then the realm goes dark, and tomorrow is different.</p>
+        <p class="when"><b>23:35</b> Tomorrow</p>
+        <h2 id="c5">They log out mid-conversation, <em>and come back to names.</em></h2>
+        <p>Bots leave the way people do: evenings, weekends, quiet Tuesdays, nights off. What stays is the society's memory of the night, who partied with whom, who heard what from whom, who was owed a favour. Tomorrow the first whisper goes to the same friends, and the stranger who was vouched for is no longer a stranger.</p>
       </div></div>
     </section>
   </div>
@@ -235,19 +228,24 @@
       <div class="sec-head reveal">
         <div>
           <p class="eyebrow">The society</p>
-          <h2 id="society-title">Small human things, <em>on purpose.</em></h2>
+          <h2 id="society-title">A society is <em>who knows whom.</em></h2>
         </div>
-        <p>A populated realm is not an inhabited one. Socius models the small decisions that make players feel a world is alive, and keeps their history. Every intent passes through the same validated server actions a player uses.</p>
+        <p>A populated realm is not an inhabited one. Socius models the small social decisions that make a world feel alive: who trusts whom, who gets vouched for, who heard what from whom. It keeps their history across sessions, and every intent passes through the same validated server actions a player uses.</p>
       </div>
       <div class="ledger reveal">
+        <article>
+          <span class="tag">Bonds</span>
+          <h3>Friendship with a history</h3>
+          <p>Every pair of bots keeps a directed score of affinity, trust and familiarity. Shared fights and favours deepen a tie; neglect lets it fade.</p>
+        </article>
         <article>
           <span class="tag">Guilds</span>
           <h3>Politics that leave marks</h3>
           <p>Guilds grow from mutual friends. Server firsts are remembered, and a ninja pull can split a guild for good.</p>
         </article>
         <article>
-          <span class="tag">Habits</span>
-          <h3>The little rituals</h3>
+          <span class="tag">Rituals</span>
+          <h3>The little gestures</h3>
           <p>Drive-by buffs, a low-health rescue, a mailbox sprint, a duel watched from the fence. The things players do without thinking.</p>
         </article>
         <article>
@@ -366,7 +364,7 @@
       <div class="try">
         <div class="reveal">
           <p class="eyebrow">Try first</p>
-          <h2 id="try-title">Run a day before you license one.</h2>
+          <h2 id="try-title">Run the society before you license it.</h2>
           <p>The core is a Node package with no runtime dependencies. Run the suite, then the 300-player demo. No API key, no account, no network calls.</p>
           <p>Free on a non-commercial realm. The license is the only thing money buys.</p>
         </div>
@@ -446,7 +444,7 @@ npm run init:azerothcore</pre></div>
       </div>
       <div class="foot-col">
         <h3>Product</h3>
-        <a href="#day">A day</a>
+        <a href="#evening">One evening</a>
         <a href="#society">The society</a>
         <a href="#proof">Proof</a>
         <a href="#license">License</a>

@@ -18,7 +18,7 @@
 @font-face{font-family:'IBM Plex Mono';src:url('fonts/ibm-plex-mono-500-normal.woff2') format('woff2');font-weight:500;font-style:normal;font-display:swap;unicode-range:U+0000-00FF,U+0131,U+0152-0153,U+02BB-02BC,U+02C6,U+02DA,U+02DC,U+0304,U+0308,U+0329,U+2000-206F,U+20AC,U+2122,U+2191,U+2193,U+2212,U+2215,U+FEFF,U+FFFD}
 @font-face{font-family:'IBM Plex Mono';src:url('fonts/ibm-plex-mono-500-normal-ext.woff2') format('woff2');font-weight:500;font-style:normal;font-display:swap;unicode-range:U+0100-02BA,U+02BD-02C5,U+02C7-02CC,U+02CE-02D7,U+02DD-02FF,U+0304,U+0308,U+0329,U+1D00-1DBF,U+1E00-1E9F,U+1EF2-1EFF,U+2020,U+20A0-20AB,U+20AD-20C4,U+2113,U+2C60-2C7F,U+A720-A7FF}
 
-/* Socius: one server day. Night map, lantern amber, Fraunces numerals. */
+/* Socius: one evening. Social map, lantern amber, Fraunces numerals. */
 :root{
   --bg:#0a0c11;
   --bg-2:#10131a;
@@ -163,7 +163,7 @@ html:not(.js) .reveal{opacity:1;transform:none}
 .facts li{font:500 11px/1 var(--mono);letter-spacing:.1em;text-transform:uppercase;color:var(--muted);border:1px solid var(--line-strong);padding:11px 14px;border-radius:2px}
 .facts li b{color:var(--bone);font-weight:500}
 
-.ledger{display:grid;grid-template-columns:repeat(3,1fr);gap:0;border-top:1px solid var(--line);border-bottom:1px solid var(--line)}
+.ledger{display:grid;grid-template-columns:repeat(4,1fr);gap:0;border-top:1px solid var(--line);border-bottom:1px solid var(--line)}
 .ledger article{padding:30px clamp(20px,2.4vw,34px) 34px;border-left:1px solid var(--line)}
 .ledger article:first-child{border-left:0;padding-left:0}
 .ledger .tag{font:500 10px/1.4 var(--mono);letter-spacing:.18em;text-transform:uppercase;color:var(--lantern)}
@@ -299,11 +299,9 @@ table.proof td:last-child{white-space:nowrap}
   .foot-brand{grid-column:1 / -1}
 
   .hud-clock{top:76px}
-  .hud-clock .num{font-size:clamp(64px,22vw,110px)}
-  .hud-stats{gap:14px;font-size:10px}
-  .hud-stats b{font-size:13px}
+  .hud-clock .num,.hud-stats{display:none}
   .chat{display:none}
-  .hero{padding-bottom:150px;align-items:flex-end}
+  .hero{padding-bottom:104px;align-items:flex-end}
   .hero h1{font-size:clamp(2.7rem,13vw,4.2rem);max-width:8.5ch;margin-top:0!important}
   .hero .eyebrow,.hero-note{display:none}
   .hero .lede{font-size:14.5px;margin:16px 0 20px}
@@ -328,6 +326,9 @@ body.inner{background:radial-gradient(1100px 480px at 85% -8%,rgba(234,166,74,.1
   .hero-note{display:none}
   .timeline .hint{display:none}
   .chat{bottom:104px;min-height:110px}
+}
+@media (min-width:861px) and (max-height:700px){
+  .hud-stats{display:none}
 }
 
 .page-head .hero-cta{margin-top:28px}

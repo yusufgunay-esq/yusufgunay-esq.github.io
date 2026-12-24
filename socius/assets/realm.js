@@ -1,5 +1,5 @@
-// The realm: one fixed night map whose clock follows the scroll.
-// It is an illustration. 50 bots, a fixed layout and fixed schedules, so a visit always tells the same day.
+// The realm: a social map of one evening, scrubbed by the scroll.
+// It is an illustration. 50 bots, a fixed layout, fixed friendships and fixed hours, so a visit always tells the same evening.
 // The chat lines are the engine's own shipped templates (templates/chatter-packs.json), filled with sample names.
 (function () {
   "use strict";
@@ -64,7 +64,7 @@
     };
   }
   var rnd = mulberry(20261212);
-  var ZONES = [[0.30, 0.46], [0.72, 0.22], [0.18, 0.80], [0.60, 0.76], [0.90, 0.54], [0.50, 0.12]];
+  var ZONES = [[0.30, 0.46], [0.72, 0.22], [0.18, 0.80], [0.60, 0.76], [0.80, 0.64], [0.50, 0.12]];
   var GROUPS = [
     { n: 5, s: 18.6, l: 4.2 }, { n: 4, s: 19.2, l: 3.8 }, { n: 4, s: 19.7, l: 3.9 },
     { n: 4, s: 20.2, l: 3.4 }, { n: 4, s: 18.9, l: 4.5 }, { n: 3, s: 19.5, l: 4.0 }
@@ -120,8 +120,29 @@
   var RUM = { x: members[0][0], w: members[1][0], b: members[2][0], c: members[3][0], d: members[4][0] };
   var MKT = { seller: members[4][1], close: members[4][2], friend: members[3][1], stranger: members[5][0] };
 
+  // friendships: every clique starts as mutual friends, and a few ties cross cliques.
+  // They are the base layer under parties, the rumour chain and the market.
+  var TIES = [];
+  members.forEach(function (list) {
+    for (var i = 0; i < list.length; i++) {
+      for (var j = i + 1; j < list.length; j++) TIES.push([list[i], list[j]]);
+    }
+  });
+  [[RUM.w, RUM.b], [RUM.b, RUM.c], [RUM.c, RUM.d], [MKT.seller, MKT.close], [MKT.seller, MKT.friend]].forEach(function (p) {
+    var a = Math.min(p[0], p[1]), b = Math.max(p[0], p[1]);
+    var seen = TIES.some(function (t) { return t[0] === a && t[1] === b; });
+    if (!seen) TIES.push([a, b]);
+  });
+  function bondsAt(h) {
+    var n = 0;
+    for (var i = 0; i < TIES.length; i++) {
+      if (act(bots[TIES[i][0]], h) && act(bots[TIES[i][1]], h)) n++;
+    }
+    return n;
+  }
+
   // ---- layout ----------------------------------------------------------------------------------
-  var W = 0, H = 0, S = 1, map = { x: 0, y: 0, w: 0, h: 0 };
+  var W = 0, H = 0, S = 1, narrow = false, shortH = false, map = { x: 0, y: 0, w: 0, h: 0 };
   var layer = null;
   var vh = window.innerHeight;
   function setup() {
@@ -130,11 +151,12 @@
     vh = ch;
     W = Math.round(cw * S); H = Math.round(ch * S);
     canvas.width = W; canvas.height = H;
-    var narrow = cw <= 860;
-    map.x = (narrow ? 0.06 : 0.45) * W;
-    map.w = (narrow ? 0.88 : 0.52) * W;
-    map.y = (narrow ? 0.14 : 0.13) * H;
-    map.h = (narrow ? 0.27 : 0.55) * H;
+    narrow = cw <= 860;
+    shortH = !narrow && ch < 820;
+    map.x = (narrow ? 0.06 : 0.43) * W;
+    map.w = (narrow ? 0.88 : 0.46) * W;
+    map.y = (shortH ? 0.16 : 0.13) * H;
+    map.h = (narrow ? 0.19 : (shortH ? 0.50 : 0.55)) * H;
     buildLayer();
     buildKeys();
   }
@@ -231,8 +253,11 @@
   }
 
   // ---- HUD -------------------------------------------------------------------------------------
-  var elHH = document.getElementById("h-hh"), elMM = document.getElementById("h-mm");
+  var EVE0 = 18, EVE1 = 24;   // the timeline and the story cover one evening
+  var elBonds = document.getElementById("h-bonds");
   var elOn = document.getElementById("s-on"), elParty = document.getElementById("s-party"), elRum = document.getElementById("s-rum");
+  var elPartyTxt = elParty && elParty.nextSibling, elRumTxt = elRum && elRum.nextSibling;
+  var tlTime = document.getElementById("tl-time");
   var chatEl = document.getElementById("chat");
   var range = document.getElementById("tl-range");
   var tlDot = document.getElementById("tl-dot"), tlMk = document.getElementById("tl-mk");
@@ -244,7 +269,7 @@
   (function curve() {
     if (!tlCurve) return;
     var pts = [], d = "";
-    for (var i = 0; i <= 96; i++) { var v = online((i / 4) % 24); pts.push(v); if (v > MAXON) MAXON = v; }
+    for (var i = 0; i <= 96; i++) { var v = online(EVE0 + (i / 96) * (EVE1 - EVE0)); pts.push(v); if (v > MAXON) MAXON = v; }
     pts.forEach(function (v, i) {
       var x = (i / 96) * 960, y = 70 - (v / MAXON) * 58;
       d += (i ? " L" : "M") + x.toFixed(1) + " " + y.toFixed(1);
@@ -270,11 +295,9 @@
 
   // scripted log: a function of the hour, so scrubbing back removes lines again
   var SCRIPT = [
-    [3.3, "BOSS_QUIET_PRO", members[0][0]],
-    [11.6, "WTB_ITEM_NEED", 30], [12.8, "TRADE_FRIEND_REPLY", 31],
-    [18.7, "FRIEND_PARTY_INVITE", members[0][1]], [19.15, "LFG_MISSING_ROLE", members[1][0]],
-    [19.55, "FRIEND_PARTY_INVITE", members[2][1]], [19.95, "LFG_MISSING_ROLE", members[3][0]],
-    [20.45, "FRIEND_PARTY_INVITE", members[4][0]],
+    [18.35, "FRIEND_PARTY_INVITE", members[1][1]], [18.7, "FRIEND_PARTY_INVITE", members[0][1]],
+    [19.15, "LFG_MISSING_ROLE", members[1][0]], [19.55, "FRIEND_PARTY_INVITE", members[2][1]],
+    [19.95, "LFG_MISSING_ROLE", members[3][0]], [20.45, "FRIEND_PARTY_INVITE", members[4][0]],
     [21.05, "sys", 0], [21.35, "sys", 1], [21.6, "sys", 2], [21.85, "sys", 3],
     [22.05, "BOSS_TRICKSTER", members[3][2]],
     [22.4, "WTB_ITEM_NEED", MKT.stranger], [22.55, "TRADE_FRIEND_REPLY", MKT.seller],
@@ -353,7 +376,7 @@
   var groupK = GROUPS.map(function () { return 0; });
   var Hnow = 20.4, Hlast = 20.4, started = false;
 
-  function chip(text, sub, x, y, alpha) {
+  function chip(text, sub, x, y, alpha, right) {
     if (alpha <= 0.01) return;
     var fs = 10.5 * S, pad = 7 * S;
     ctx.font = fs + "px " + MONO;
@@ -361,6 +384,9 @@
     ctx.font = (9 * S) + "px " + MONO;
     var w2 = sub ? ctx.measureText(sub).width : 0;
     var w = Math.max(w1, w2) + pad * 2, h = (sub ? 34 : 22) * S;
+    if (right) x -= w;
+    x = clamp(x, 8 * S, W - w - 8 * S);
+    y = clamp(y, 8 * S, H - h - 8 * S);
     ctx.globalAlpha = alpha;
     ctx.fillStyle = "rgba(10,12,17,.88)";
     ctx.strokeStyle = "rgba(234,166,74,.55)";
@@ -407,16 +433,18 @@
       if (live) zoneCount[bo.zone]++;
     }
 
-    // zone labels
+    // zone labels (desktop only; the phone map is too short for two rows of text)
     ctx.textBaseline = "alphabetic";
     ctx.font = (10.5 * S) + "px " + MONO;
-    ZONES.forEach(function (z, zi) {
-      var label = cfg.zones[zi].toLocaleUpperCase(cfg.lang);
-      ctx.fillStyle = "rgba(143,168,207,.6)";
-      var tx = zx(z[0]), ty = zy(z[1]) - Math.min(map.w, map.h) * 0.205;
-      ctx.textAlign = "center";
-      ctx.fillText(label + "  " + pad2(zoneCount[zi]), tx, ty);
-    });
+    if (!narrow && !shortH) {
+      ZONES.forEach(function (z, zi) {
+        var label = cfg.zones[zi].toLocaleUpperCase(cfg.lang);
+        ctx.fillStyle = "rgba(143,168,207,.6)";
+        var tx = zx(z[0]), ty = zy(z[1]) - Math.min(map.w, map.h) * 0.205;
+        ctx.textAlign = "center";
+        ctx.fillText(label + "  " + pad2(zoneCount[zi]), tx, ty);
+      });
+    }
     ctx.textAlign = "left";
 
     // offline homes
@@ -430,8 +458,23 @@
     }
     ctx.globalAlpha = 1;
 
-    // parties
+    // friendships: the quiet web under everything else
     var partyGroups = partiesAt(h);
+    var partySet = {};
+    partyGroups.forEach(function (gi) { partySet[gi] = 1; });
+    ctx.lineWidth = S;
+    for (var ti = 0; ti < TIES.length; ti++) {
+      var ta = bots[TIES[ti][0]], tb = bots[TIES[ti][1]];
+      var tAl = Math.min(ta.a, tb.a);
+      if (tAl < 0.04) continue;
+      var sameClique = ta.g >= 0 && ta.g === tb.g;
+      ctx.strokeStyle = sameClique
+        ? "rgba(245,194,125," + ((0.14 + (partySet[ta.g] || 0) * 0.08) * tAl) + ")"
+        : "rgba(143,168,207," + (0.22 * tAl) + ")";
+      ctx.beginPath(); ctx.moveTo(ta.px, ta.py); ctx.lineTo(tb.px, tb.py); ctx.stroke();
+    }
+
+    // parties
     members.forEach(function (list, gi) {
       var on = partyGroups.indexOf(gi) >= 0;
       groupK[gi] += ((on ? 1 : 0) - groupK[gi]) * (reduce ? 1 : Math.min(1, dt * 2.5));
@@ -509,9 +552,13 @@
         if (t <= 0) return;
         var B = bots[bu[0]];
         ctx.beginPath(); ctx.moveTo(sel.px, sel.py); ctx.lineTo(lerp(sel.px, B.px, t), lerp(sel.py, B.py, t)); ctx.stroke();
-        if (t >= 1) chip(bu[1], bu[2], B.px + 10 * S, B.py + 8 * S, mFade);
+        if (t >= 1) {
+          var bx = B.px + 10 * S, br = false;
+          if (narrow && bu[0] === MKT.friend) { bx = B.px - 10 * S; br = true; }
+          chip(bu[1], bu[2], bx, B.py + 8 * S, mFade, br);
+        }
       });
-      chip(T.ask + " 20g", T.illustrative, sel.px + 10 * S, sel.py - 42 * S, Math.min(1, mp * 5) * mFade);
+      chip(T.ask + " 20g", T.illustrative, sel.px - 10 * S, sel.py - 42 * S, Math.min(1, mp * 5) * mFade, true);
     }
 
     // bots
@@ -537,7 +584,7 @@
   }
 
   // ---- loop ------------------------------------------------------------------------------------
-  var lastT = 0, rafId = 0, dirty = true, seen = true, lastMin = -1, lastOn = -1, lastParty = -1, lastRum = -1, inHero = true;
+  var lastT = 0, rafId = 0, dirty = true, seen = true, lastMin = -1, lastOn = -1, lastParty = -1, lastRum = -1, lastBonds = -1, inHero = true;
   var cardState = [];
 
   function updateHud() {
@@ -545,21 +592,28 @@
     var mm = t[0] * 60 + t[1];
     if (mm !== lastMin) {
       lastMin = mm;
-      if (elHH) elHH.textContent = pad2(t[0]);
-      if (elMM) elMM.textContent = pad2(t[1]);
-      if (range) { range.value = (Hnow).toFixed(2); range.setAttribute("aria-valuetext", pad2(t[0]) + ":" + pad2(t[1])); }
-      var f = Hnow / 24;
+      if (tlTime) tlTime.textContent = pad2(t[0]) + ":" + pad2(t[1]);
+      if (range) { range.value = Hnow.toFixed(2); range.setAttribute("aria-valuetext", pad2(t[0]) + ":" + pad2(t[1])); }
+      var f = clamp((Hnow - EVE0) / (EVE1 - EVE0), 0, 1);
       if (tlMk) { tlMk.setAttribute("x1", f * 960); tlMk.setAttribute("x2", f * 960); }
       if (tlDot) {
         tlDot.style.left = (f * 100) + "%";
-        tlDot.style.top = ((70 - (online(Hnow % 24) / MAXON) * 58) / 76 * 100) + "%";
+        tlDot.style.top = ((70 - (online(Hnow) / MAXON) * 58) / 76 * 100) + "%";
       }
+      var bonds = bondsAt(Hnow);
+      if (bonds !== lastBonds && elBonds) { elBonds.textContent = bonds; lastBonds = bonds; }
     }
-    var on = online(Hnow % 24), par = partiesAt(Hnow).length;
+    var on = online(Hnow), par = partiesAt(Hnow).length;
     var rum = Hnow > 20.95 && Hnow < 22.2 ? 1 : 0;
     if (on !== lastOn && elOn) { elOn.textContent = on; lastOn = on; }
-    if (par !== lastParty && elParty) { elParty.textContent = par; lastParty = par; }
-    if (rum !== lastRum && elRum) { elRum.textContent = rum; lastRum = rum; }
+    if (par !== lastParty && elParty) {
+      elParty.textContent = par; lastParty = par;
+      if (elPartyTxt && cfg.lang !== "tr") elPartyTxt.textContent = par === 1 ? "party" : "parties";
+    }
+    if (rum !== lastRum && elRum) {
+      elRum.textContent = rum; lastRum = rum;
+      if (elRumTxt && cfg.lang !== "tr") elRumTxt.textContent = rum === 1 ? "rumour" : "rumours";
+    }
   }
 
   function updateLog() {

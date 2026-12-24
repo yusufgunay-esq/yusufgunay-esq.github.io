@@ -20,7 +20,7 @@
 
 ## Developer tools
 
-- [Socius](https://yusufgunay-esq.github.io/socius/): a commercial society engine for MMO player bots: friend-first parties, human schedules, word-of-mouth rumours, an emergent market and guild politics. Free for non-commercial realms; [commercial license](https://yusufgunay-esq.github.io/socius/commercial.html) and install service from 99 USD per realm, per year.
+- [Socius](https://yusufgunay-esq.github.io/socius/): a commercial society engine for MMO player bots: friendships with memory, friend-first parties, word-of-mouth rumours, relationship-aware trade and guild politics. Free for non-commercial realms; [commercial license](https://yusufgunay-esq.github.io/socius/commercial.html) and install service from 99 USD per realm, per year.
 
 ## Policies
 

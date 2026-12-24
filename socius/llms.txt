@@ -1,12 +1,12 @@
 # Socius
 
-> Commercial society engine for MMO player bots: friend-first parties, human hours, word-of-mouth rumours, an emergent market and guild politics. No LLM, no GPU.
+> Commercial society engine for MMO player bots: friendships with memory, friend-first parties, word-of-mouth rumours, relationship-aware trade and guild politics. No LLM, no GPU.
 
 Socius is a clean-room TypeScript engine that sits beside the bots already playing an MMORPG and adds the social layer. It is a commercial product with a free non-commercial path. AzerothCore is verified on a live realm; CMaNGOS, TrinityCore and custom worlds connect through the Wire protocol and an adapter.
 
 ## Pages
 
-- [Socius home](https://yusufgunay-esq.github.io/socius/): a scroll-driven server day (parties, rumours, market), the verified evidence and the license.
+- [Socius home](https://yusufgunay-esq.github.io/socius/): a scroll-driven evening in the realm (friendships, parties, rumours, market), the verified evidence and the license.
 - [Commercial license](https://yusufgunay-esq.github.io/socius/commercial.html): tiers, 2026 prices, install service, terms and refund.
 - [Türkçe ana sayfa](https://yusufgunay-esq.github.io/socius/tr/): Turkish version of the home page.
 - [Türkçe ticari lisans](https://yusufgunay-esq.github.io/socius/tr/commercial.html): Turkish version of the commercial page.
