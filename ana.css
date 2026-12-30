@@ -65,8 +65,8 @@ a { color: inherit; }
 .adlar a:hover, .adlar a.secili { border-bottom-color: currentColor; }
 
 .bas { display: flex; flex-wrap: wrap; justify-content: space-between; align-items: flex-end; padding: clamp(72px, 9vw, 150px) var(--kenar) clamp(30px, 3.6vw, 56px); }
-.bas h2 { margin-right: 40px; }
-.bas p { max-width: 27em; margin-top: 14px; }
+.bas h2 { min-width: 0; margin-right: 40px; }
+.bas p { min-width: 0; max-width: min(27em, 100%); margin-top: 14px; }
 
 /* Ready to install: each app gets its own field */
 .hazir .ad, .kertik .ad { font: 400 26px/1.2 var(--serif); }
@@ -184,6 +184,8 @@ a { color: inherit; }
   body { font-size: 17px; }
   .ust nav a.ikincil { display: none; }
   .marka span { display: none; }
+  .bas { display: block; }
+  .bas h2 { margin-right: 0; }
   .bas p { margin-top: 16px; }
   .kertik { background: #C9A6BE; }
   .kertik .metin { position: static; width: auto; padding: 30px var(--kenar) 26px; }
