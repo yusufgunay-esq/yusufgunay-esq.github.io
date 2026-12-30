@@ -227,6 +227,8 @@ a:hover > .l-ok { transform: translateX(4px); color: var(--murekkep); }
 .fiyat li { position: relative; padding-left: 20px; font-size: 15px; color: var(--metin); }
 .fiyat li::before { content: ""; position: absolute; left: 0; top: .62em; width: 7px; height: 7px; border-radius: 50%; background: var(--vurgu); }
 .fiyat .dugme { margin-top: auto; justify-content: center; }
+.dugme[hidden] { display: none; }
+.fiyat .dugme:not([hidden]) + .dugme { margin-top: 0; }
 .fiyat.one .dugme { background: var(--fildisi); color: #111311; }
 .fiyat.one .dugme:hover { background: #fff; }
 .fiyat-alt { margin-top: 28px; font-size: 14px; color: var(--soluk); max-width: 84ch; }
