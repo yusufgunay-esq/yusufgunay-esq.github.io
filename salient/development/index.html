@@ -1,0 +1,182 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<link rel="canonical" href="https://yusufgunay-esq.github.io/salient/development/">
+<link rel="alternate" hreflang="en" href="https://yusufgunay-esq.github.io/salient/development/">
+<link rel="alternate" hreflang="tr" href="https://yusufgunay-esq.github.io/salient/tr/gelistirme/">
+<link rel="alternate" hreflang="x-default" href="https://yusufgunay-esq.github.io/salient/development/">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="Günay Studio">
+<meta property="og:locale" content="en_US">
+<meta property="og:url" content="https://yusufgunay-esq.github.io/salient/development/">
+<meta property="og:image" content="https://yusufgunay-esq.github.io/salient/og.png">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta name="twitter:card" content="summary_large_image">
+<link rel="icon" href="../../favicon.svg" type="image/svg+xml">
+<title>Salient in development: in-game captures</title>
+<meta name="description" content="Unretouched captures from Salient as it runs today, what already works in the first-person shooter, what is being built now and which fronts come after.">
+<meta property="og:title" content="Salient: where the line stands">
+<meta property="og:description" content="Captures from the running game, and an honest list of what works and what does not yet.">
+<meta name="theme-color" content="#0E1729">
+<link rel="preload" href="../fonts/archivo-genis.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="stylesheet" href="../salient.css">
+<script type="application/ld+json">
+{"@context":"https://schema.org","@type":"WebPage","url":"https://yusufgunay-esq.github.io/salient/development/","name":"Salient in development","about":{"@type":"VideoGame","@id":"https://yusufgunay-esq.github.io/salient/#game","name":"Salient"},"publisher":{"@type":"Organization","@id":"https://yusufgunay-esq.github.io/#studio","name":"Günay Studio"}}
+</script>
+</head>
+<body>
+<a class="atla" href="#ana">Skip to content</a>
+<header class="ust">
+  <a class="marka" href="../../"><img src="../../marka/g-isaret.svg" alt="" width="24" height="24"><span>Günay Studio</span></a>
+  <nav aria-label="Pages">
+    <a href="../" >The game</a>
+    <a href="./" aria-current="page">Development</a>
+    <a class="dil" href="../tr/gelistirme/" hreflang="tr" lang="tr" aria-label="Türkçe">TR</a>
+  </nav>
+</header>
+
+<main id="ana">
+<section class="acilis dev-acilis" aria-labelledby="dev-b">
+  <div class="ic">
+    <p class="ad">Salient</p>
+    <h1 id="dev-b">Where the line stands.</h1>
+    <div class="acilis-alt">
+      <p>Everything on this page comes out of the game as it runs in the studio today, unfinished parts included.</p>
+      <p class="kunye">Target visuals were made with AI; in-game captures are real.</p>
+    </div>
+  </div>
+</section>
+
+<section class="sicra" aria-labelledby="cephe-b">
+  <div class="ic">
+    <header class="bas">
+      <h2 id="cephe-b">One front, four heights.</h2>
+      <p>The same battle, from the grass up to the map you land from. Press Rise.</p>
+    </header>
+    <div class="sahne" data-sahne>
+      <div class="kareler"><div class="yigin">
+        <figure class="kare" data-ad="On foot">
+          <img src="../img/android-1600.webp" srcset="../img/android-900.webp 900w, ../img/android-1600.webp 1600w" width="1600" height="900" alt="In-game capture: first-person view behind a rifle in tall grass while two androids lift off on their thrusters." sizes="(min-width:1320px) 1160px, 92vw" decoding=async>
+          <figcaption>On foot. Your squad takes the short way, over the wall.</figcaption>
+        </figure>
+        <figure class="kare" data-ad="Armour">
+          <img src="../img/tank-1600.webp" srcset="../img/tank-900.webp 900w, ../img/tank-1600.webp 1600w" width="1600" height="900" alt="In-game capture: a cobalt tank seen from behind on a dirt road, its shield raised, solar panels on both sides." sizes="(min-width:1320px) 1160px, 92vw" loading=lazy decoding=async>
+          <figcaption>The same road from a tank, shield up.</figcaption>
+        </figure>
+        <figure class="kare" data-ad="Air">
+          <img src="../img/ucak-1600.webp" srcset="../img/ucak-900.webp 900w, ../img/ucak-1600.webp 1600w" width="1600" height="900" alt="In-game capture: a bomber banking over green plains with a tall white cloud ahead." sizes="(min-width:1320px) 1160px, 92vw" loading=lazy decoding=async>
+          <figcaption>A bomber, a hundred metres over both.</figcaption>
+        </figure>
+        <figure class="kare" data-ad="The whole front">
+          <img src="../img/ag-1600.webp" srcset="../img/ag-900.webp 900w, ../img/ag-1600.webp 1600w" width="1600" height="900" alt="In-game capture: the whole battlefield seen from above, with roads, lakes and the relays marked in orange." sizes="(min-width:1320px) 1160px, 92vw" loading=lazy decoding=async>
+          <figcaption>And the whole front, where you choose where to land.</figcaption>
+        </figure>
+      </div></div>
+      <div class="kumanda" hidden>
+        <button type="button" class="q" data-yuksel><span>Rise</span></button>
+        <div class="bedenler-sec" role="group" aria-label="Choose a height"></div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section class="hat" aria-labelledby="hat-b">
+  <div class="ic">
+    <header class="bas">
+      <h2 id="hat-b">Held, contested, ahead.</h2>
+      <p>A front is won one sector at a time. So is the game.</p>
+    </header>
+    <div class="hat-uc">
+      <div class="alindi">
+        <h3>Held <span>works today</span></h3>
+        <ul>
+          <li>The whole Sun Tower front, six sectors from the first trench to the tower.</li>
+          <li>All five bodies, for both sides.</li>
+          <li>Walls that crack where they are hit and come down piece by piece. The rubble stays.</li>
+          <li>Tanks, fighters, bombers, and a sky ship big enough to come apart in the air.</li>
+          <li>A dust storm that blinds the other machines as much as it blinds you.</li>
+        </ul>
+      </div>
+      <div class="catisma">
+        <h3>Contested <span>being built now</span></h3>
+        <ul>
+          <li>Bringing the redrawn weapons and machines together in one build.</li>
+          <li>Small droids you call down to fight beside you.</li>
+          <li>Holding a steady frame rate with everything on the field at once.</li>
+        </ul>
+      </div>
+      <div class="ileri">
+        <h3>Ahead <span>on paper</span></h3>
+        <ul>
+          <li>Wind Pass, a mountain strait under turbines with 200-metre blades.</li>
+          <li>Vertical City, fought on the faces of leaning towers.</li>
+          <li>The Dam, where the valley fills and the war moves uphill.</li>
+        </ul>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section class="kareleri" aria-labelledby="kr-b">
+  <div class="ic">
+    <h2 id="kr-b">Straight from the field</h2>
+    <div class="duvar">
+      <figure class="g1">
+        <img src="../img/kiyi-1600.webp" srcset="../img/kiyi-900.webp 900w, ../img/kiyi-1600.webp 1600w" width="1600" height="900" alt="In-game capture: six androids of the Coast in ivory, cobalt, green and black armour, standing in a line with the Sun Tower behind them." sizes="(min-width:1320px) 1160px, 92vw" loading=lazy decoding=async>
+        <figcaption>The Coast.</figcaption>
+      </figure>
+      <figure class="g2">
+        <img src="../img/sirt-1600.webp" srcset="../img/sirt-900.webp 900w, ../img/sirt-1600.webp 1600w" width="1600" height="900" alt="In-game capture: three androids of the Ridge in orange, grey and brown armour." sizes="(min-width:800px) 48vw, 92vw" loading=lazy decoding=async>
+        <figcaption>The Ridge.</figcaption>
+      </figure>
+      <figure class="g3">
+        <img src="../img/yikinti-1600.webp" srcset="../img/yikinti-900.webp 900w, ../img/yikinti-1600.webp 1600w" width="1600" height="900" alt="In-game capture: a collapsed building lying in the grass as large pale blocks." sizes="(min-width:800px) 48vw, 92vw" loading=lazy decoding=async>
+        <figcaption>A house, after the tank was done with it.</figcaption>
+      </figure>
+      <figure class="g4">
+        <img src="../img/aksam-1600.webp" srcset="../img/aksam-900.webp 900w, ../img/aksam-1600.webp 1600w" width="1600" height="900" alt="In-game capture: the Sun Tower at dusk, light running to it from every side, over mirrors, a pool and the walls of the front." sizes="(min-width:1320px) 1160px, 92vw" loading=lazy decoding=async>
+        <figcaption>The Sun Tower at dusk.</figcaption>
+      </figure>
+    </div>
+  </div>
+</section>
+
+<section class="kapanis">
+  <div class="ic">
+    <p>Seen enough of today? Go and look at tomorrow.</p>
+    <a class="dugme" href="../">Back to the game</a>
+  </div>
+</section>
+</main>
+<footer class="alt">
+  <div class="alt-ic">
+    <a class="alt-yazi" href="../../"><img src="../../marka/g-isaret.svg" alt="" width="30" height="30">Günay Studio</a>
+    <nav aria-label="Games">
+      <h2>Games</h2>
+      <ul>
+        <li><a href="../../salient/">Salient</a></li>
+        <li><a href="../../kampus/">Kampüs</a></li>
+        <li><a href="../../muhur/">Mühür</a></li>
+        <li><a href="https://yusufgunay-esq.github.io/ahali-site/">Ahali</a></li>
+        <li><a href="../../folly-golf/">Folly Golf</a></li>
+      </ul>
+    </nav>
+    <nav aria-label="Studio">
+      <h2>Studio</h2>
+      <ul>
+        <li><a href="../../">Home</a></li>
+        <li><a href="mailto:yusufgunay@gmail.com">Email</a></li>
+        <li><a href="https://github.com/yusufgunay-esq" rel="noopener">GitHub</a></li>
+        <li><a href="https://www.linkedin.com/company/gunay-studio" rel="noopener">LinkedIn</a></li>
+      </ul>
+    </nav>
+  </div>
+  <p class="alt-not">© 2026 Günay Studio</p>
+</footer>
+
+<script src="../salient.js" defer></script>
+</body>
+</html>
