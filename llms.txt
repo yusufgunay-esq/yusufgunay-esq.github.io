@@ -6,7 +6,7 @@
 
 - [Divit](https://yusufgunay-esq.github.io/divit-site/): a calm, offline writing desk for Windows 10 and 11. Microsoft Store.
 - Tern: a light browser for Windows 11 built on the system web engine. Free for personal use; organizations buy a yearly [Organization License](https://yusufgunay-esq.github.io/pricing/) at 12 USD per device (400 TL in Türkiye, VAT excluded), with a 30-day trial and a 30-day money-back guarantee. Not yet released.
-- [OPCON](https://yusufgunay-esq.github.io/opcon-site/): a console for terminal coding agents, Windows and macOS.
+- [OPCON](https://yusufgunay-esq.github.io/opcon-site/): a console for terminal coding agents on Windows 10 and 11; macOS is planned.
 - [Wend](https://yusufgunay-esq.github.io/wend-site/): walking loops through quiet streets, offline maps, Android.
 - [Leucine](https://yusufgunay-esq.github.io/leucine-site/): a local-first protein tracker for Android.
 - [Kemankeş](https://yusufgunay-esq.github.io/kemankes-web/): an archery scorebook for Android. Touch scoring on the World Archery target face with the shaft line rule, group centre and one-sigma ellipse, and sight adjustment in clicks. Local first, closed testing, English and Turkish.

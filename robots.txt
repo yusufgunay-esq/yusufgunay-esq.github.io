@@ -15,3 +15,4 @@ Sitemap: https://yusufgunay-esq.github.io/leucine-site/sitemap.xml
 Sitemap: https://yusufgunay-esq.github.io/kemankes-web/sitemap.xml
 Sitemap: https://yusufgunay-esq.github.io/ahali-site/sitemap.xml
 Sitemap: https://yusufgunay-esq.github.io/boykot/sitemap.xml
+Sitemap: https://yusufgunay-esq.github.io/politik-ikilem/sitemap.xml
