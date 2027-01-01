@@ -210,6 +210,8 @@ a:hover > .l-ok { transform: translateX(4px); color: var(--murekkep); }
 .perde-yazi .bag { color: var(--fildisi); }
 .rozet { display: inline-flex; align-items: center; gap: 8px; padding: 6px 12px; border-radius: 999px; font-size: 12.5px; letter-spacing: .04em; background: rgba(245, 242, 235, .14); color: var(--fildisi); -webkit-backdrop-filter: blur(10px); backdrop-filter: blur(10px); margin-bottom: 18px; }
 .rozet::before { content: ""; width: 6px; height: 6px; border-radius: 50%; background: #E8B86A; }
+.perde .hedef { position: absolute; z-index: 2; top: clamp(16px, 2vw, 28px); right: clamp(16px, 2vw, 28px); margin: 0; background: rgba(6, 9, 8, .62); }
+.perde .hedef::before { content: none; }
 
 /* ---------- Pricing ---------- */
 .fiyatlar { display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: clamp(16px, 2vw, 24px); align-items: stretch; }
