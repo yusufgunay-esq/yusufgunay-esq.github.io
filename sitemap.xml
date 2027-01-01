@@ -1,10 +1,94 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9" xmlns:xhtml="http://www.w3.org/1999/xhtml">
-  <url><loc>https://yusufgunay-esq.github.io/</loc><lastmod>2026-12-24</lastmod></url>
+  <url><loc>https://yusufgunay-esq.github.io/</loc><lastmod>2026-12-30</lastmod></url>
   <url><loc>https://yusufgunay-esq.github.io/pricing/</loc><lastmod>2026-12-12</lastmod></url>
   <url><loc>https://yusufgunay-esq.github.io/terms/</loc><lastmod>2026-12-12</lastmod></url>
   <url><loc>https://yusufgunay-esq.github.io/privacy/</loc><lastmod>2026-12-12</lastmod></url>
   <url><loc>https://yusufgunay-esq.github.io/refunds/</loc><lastmod>2026-12-12</lastmod></url>
+  <url>
+    <loc>https://yusufgunay-esq.github.io/salient/</loc>
+    <lastmod>2026-12-30</lastmod>
+    <xhtml:link rel="alternate" hreflang="en" href="https://yusufgunay-esq.github.io/salient/"/>
+    <xhtml:link rel="alternate" hreflang="tr" href="https://yusufgunay-esq.github.io/salient/tr/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://yusufgunay-esq.github.io/salient/"/>
+  </url>
+  <url>
+    <loc>https://yusufgunay-esq.github.io/salient/tr/</loc>
+    <lastmod>2026-12-30</lastmod>
+    <xhtml:link rel="alternate" hreflang="en" href="https://yusufgunay-esq.github.io/salient/"/>
+    <xhtml:link rel="alternate" hreflang="tr" href="https://yusufgunay-esq.github.io/salient/tr/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://yusufgunay-esq.github.io/salient/"/>
+  </url>
+  <url>
+    <loc>https://yusufgunay-esq.github.io/salient/development/</loc>
+    <lastmod>2026-12-30</lastmod>
+    <xhtml:link rel="alternate" hreflang="en" href="https://yusufgunay-esq.github.io/salient/development/"/>
+    <xhtml:link rel="alternate" hreflang="tr" href="https://yusufgunay-esq.github.io/salient/tr/gelistirme/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://yusufgunay-esq.github.io/salient/development/"/>
+  </url>
+  <url>
+    <loc>https://yusufgunay-esq.github.io/salient/tr/gelistirme/</loc>
+    <lastmod>2026-12-30</lastmod>
+    <xhtml:link rel="alternate" hreflang="en" href="https://yusufgunay-esq.github.io/salient/development/"/>
+    <xhtml:link rel="alternate" hreflang="tr" href="https://yusufgunay-esq.github.io/salient/tr/gelistirme/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://yusufgunay-esq.github.io/salient/development/"/>
+  </url>
+  <url>
+    <loc>https://yusufgunay-esq.github.io/kampus/</loc>
+    <lastmod>2026-12-30</lastmod>
+    <xhtml:link rel="alternate" hreflang="en" href="https://yusufgunay-esq.github.io/kampus/"/>
+    <xhtml:link rel="alternate" hreflang="tr" href="https://yusufgunay-esq.github.io/kampus/tr/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://yusufgunay-esq.github.io/kampus/"/>
+  </url>
+  <url>
+    <loc>https://yusufgunay-esq.github.io/kampus/tr/</loc>
+    <lastmod>2026-12-30</lastmod>
+    <xhtml:link rel="alternate" hreflang="en" href="https://yusufgunay-esq.github.io/kampus/"/>
+    <xhtml:link rel="alternate" hreflang="tr" href="https://yusufgunay-esq.github.io/kampus/tr/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://yusufgunay-esq.github.io/kampus/"/>
+  </url>
+  <url>
+    <loc>https://yusufgunay-esq.github.io/kampus/development/</loc>
+    <lastmod>2026-12-30</lastmod>
+    <xhtml:link rel="alternate" hreflang="en" href="https://yusufgunay-esq.github.io/kampus/development/"/>
+    <xhtml:link rel="alternate" hreflang="tr" href="https://yusufgunay-esq.github.io/kampus/tr/gelistirme/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://yusufgunay-esq.github.io/kampus/development/"/>
+  </url>
+  <url>
+    <loc>https://yusufgunay-esq.github.io/kampus/tr/gelistirme/</loc>
+    <lastmod>2026-12-30</lastmod>
+    <xhtml:link rel="alternate" hreflang="en" href="https://yusufgunay-esq.github.io/kampus/development/"/>
+    <xhtml:link rel="alternate" hreflang="tr" href="https://yusufgunay-esq.github.io/kampus/tr/gelistirme/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://yusufgunay-esq.github.io/kampus/development/"/>
+  </url>
+  <url>
+    <loc>https://yusufgunay-esq.github.io/muhur/</loc>
+    <lastmod>2026-12-30</lastmod>
+    <xhtml:link rel="alternate" hreflang="en" href="https://yusufgunay-esq.github.io/muhur/"/>
+    <xhtml:link rel="alternate" hreflang="tr" href="https://yusufgunay-esq.github.io/muhur/tr/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://yusufgunay-esq.github.io/muhur/"/>
+  </url>
+  <url>
+    <loc>https://yusufgunay-esq.github.io/muhur/tr/</loc>
+    <lastmod>2026-12-30</lastmod>
+    <xhtml:link rel="alternate" hreflang="en" href="https://yusufgunay-esq.github.io/muhur/"/>
+    <xhtml:link rel="alternate" hreflang="tr" href="https://yusufgunay-esq.github.io/muhur/tr/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://yusufgunay-esq.github.io/muhur/"/>
+  </url>
+  <url>
+    <loc>https://yusufgunay-esq.github.io/muhur/development/</loc>
+    <lastmod>2026-12-30</lastmod>
+    <xhtml:link rel="alternate" hreflang="en" href="https://yusufgunay-esq.github.io/muhur/development/"/>
+    <xhtml:link rel="alternate" hreflang="tr" href="https://yusufgunay-esq.github.io/muhur/tr/gelistirme/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://yusufgunay-esq.github.io/muhur/development/"/>
+  </url>
+  <url>
+    <loc>https://yusufgunay-esq.github.io/muhur/tr/gelistirme/</loc>
+    <lastmod>2026-12-30</lastmod>
+    <xhtml:link rel="alternate" hreflang="en" href="https://yusufgunay-esq.github.io/muhur/development/"/>
+    <xhtml:link rel="alternate" hreflang="tr" href="https://yusufgunay-esq.github.io/muhur/tr/gelistirme/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://yusufgunay-esq.github.io/muhur/development/"/>
+  </url>
   <url>
     <loc>https://yusufgunay-esq.github.io/folly-golf/</loc>
     <lastmod>2026-12-12</lastmod>

@@ -15,6 +15,9 @@
 
 ## Games
 
+- [Salient](https://yusufgunay-esq.github.io/salient/) ([Türkçe](https://yusufgunay-esq.github.io/salient/tr/)): a single-player first-person shooter set in 2090, where only machines fight; androids, tanks and aircraft share one front. PC. Status: in development, no public build yet; [in-game captures](https://yusufgunay-esq.github.io/salient/development/).
+- [Kampüs](https://yusufgunay-esq.github.io/kampus/) ([Türkçe](https://yusufgunay-esq.github.io/kampus/tr/)): a single-player life sim set in an open-world university. PC. Status: in development, no public build yet; [in-game captures](https://yusufgunay-esq.github.io/kampus/development/).
+- [Mühür](https://yusufgunay-esq.github.io/muhur/) ([Türkçe](https://yusufgunay-esq.github.io/muhur/tr/)): a third-person action adventure in which seals are learned by hand and pressed in the middle of a fight. PC. Status: in development, no public build yet; [in-game captures](https://yusufgunay-esq.github.io/muhur/development/).
 - [Folly Golf](https://yusufgunay-esq.github.io/folly-golf/) ([Türkçe](https://yusufgunay-esq.github.io/folly-golf/tr/)) and its [development log](https://yusufgunay-esq.github.io/folly-golf/gunluk/): a physics golf game touring real places. One world is built: Giresun (tea gardens, timber bridges, hazelnut hills), with eighteen seeded holes, computer players and ghost runs. Ten more worlds are planned. Windows and Android. Status: pre-alpha, no public build yet.
 - [Ahali](https://yusufgunay-esq.github.io/ahali-site/): a life simulation. Raise a family across generations, build and paint the home you imagine with one paint system for every surface, and watch a hand-painted town live on its own. Site images are target-look renders. Status: in development, no public build yet.
 
@@ -34,4 +37,4 @@
 
 - Contact: yusufgunay@gmail.com, [GitHub](https://github.com/yusufgunay-esq), [LinkedIn](https://www.linkedin.com/company/gunay-studio)
 - Data: the website sets no cookies and loads no trackers; pre-release game builds store data on-device only and make no network connections from game code.
-- Neither game has a release date, a price or a public build yet; the pages describe the current state of development.
+- None of the games has a release date, a price or a public build yet; the pages describe the current state of development.
