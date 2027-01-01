@@ -6,21 +6,31 @@
 @font-face { font-family: "Alegreya Sans"; src: url("fonts/alegreya-sans-kalin.woff2") format("woff2"); font-weight: 700; font-display: swap; }
 @font-face { font-family: "Alegreya Sans Ek"; src: url("fonts/alegreya-sans-kalin-ext.woff2") format("woff2"); font-weight: 700; font-display: swap; unicode-range: U+0100-02AF, U+1E00-1E9F; }
 
+/* Registered as colours, so day turns to night in one move: ground and text together */
+@property --zemin { syntax: "<color>"; inherits: true; initial-value: #F2D9A6; }
+@property --levha { syntax: "<color>"; inherits: true; initial-value: #FBEBC8; }
+@property --murekkep { syntax: "<color>"; inherits: true; initial-value: #1E1512; }
+@property --metin { syntax: "<color>"; inherits: true; initial-value: #3E2C22; }
+@property --cizgi { syntax: "<color>"; inherits: true; initial-value: #1E1512; }
+@property --vurgu { syntax: "<color>"; inherits: true; initial-value: #C23D16; }
+@property --su { syntax: "<color>"; inherits: true; initial-value: #14706C; }
+
 :root {
   color-scheme: light;
   --zemin: #F2D9A6; --levha: #FBEBC8; --murekkep: #1E1512; --metin: #3E2C22; --cizgi: #1E1512; --vurgu: #C23D16; --su: #14706C;
   --kenar: clamp(20px, 5vw, 88px); --kalem: clamp(3px, .36vw, 6px);
   --baslik: "Rakkas", "Rakkas Ek", Georgia, serif;
   --govde: "Alegreya Sans", "Alegreya Sans Ek", system-ui, sans-serif;
+  transition: --zemin .9s, --levha .9s, --murekkep .9s, --metin .9s, --cizgi .9s, --vurgu .9s, --su .9s;
 }
 .gece { color-scheme: dark; --zemin: #14203F; --levha: #1E2E57; --murekkep: #F6E7BE; --metin: #C9D0E6; --cizgi: #080D1C; --vurgu: #F3A544; --su: #6CC7C0; }
 *, *::before, *::after { box-sizing: border-box; }
 html { -webkit-text-size-adjust: 100%; }
-body { margin: 0; background: var(--zemin); color: var(--metin); font: 400 20px/1.5 var(--govde); transition: background 1.2s, color 1.2s; }
+body { margin: 0; background: var(--zemin); color: var(--metin); font: 400 20px/1.5 var(--govde); }
 img { display: block; width: 100%; height: auto; }
 h1, h2, h3, p, figure, ul, ol { margin: 0; padding: 0; }
 ul, ol { list-style: none; }
-h1, h2, h3, .ad, .son p { font-family: var(--baslik); font-weight: 400; color: var(--murekkep); text-wrap: balance; transition: color 1.2s; }
+h1, h2, h3, .ad, .son p { font-family: var(--baslik); font-weight: 400; color: var(--murekkep); text-wrap: balance; }
 h2 { font-size: clamp(36px, 4.8vw, 72px); line-height: 1.02; }
 a { color: inherit; }
 :focus-visible { outline: 4px solid var(--vurgu); outline-offset: 3px; }
